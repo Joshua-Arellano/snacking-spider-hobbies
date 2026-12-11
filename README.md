@@ -339,7 +339,7 @@ lib/
   commissions.ts     commission/chat/subscriber data access
   auth.ts env.ts utils.ts markdown.ts rate-limit.ts turnstile.ts storage.ts
   sanitize.ts image-source.ts image-signature.ts commission-status.ts
-public/              logo.svg, icon.svg, og.png, logo-512.png, placeholders/, demo/
+public/              brand/, products/, placeholders/
 proxy.ts             Supabase session refresh for /admin
 supabase/migrations/ SQL schema + RLS
 scripts/seed.mjs     seed Supabase content
@@ -348,13 +348,12 @@ tests/               unit/ (Vitest) and e2e/ (Playwright)
 
 ### Images
 
-Real studio photography isn't in yet. The demo catalogue uses bundled stock
-photos in [`public/demo/`](public/demo) (from Unsplash, under the Unsplash
-License), and `/public/placeholders/` holds labeled, fixed-size SVGs
-(`square.svg` for products, `photo.svg` for gallery/portfolio/blog,
-`portrait.svg` for the maker) used as fallbacks. Replace them with real images
-in Supabase Storage or Shopify and set the URLs in the admin — every image is
-rendered with a fixed aspect ratio so swapping it causes no layout shift.
+The studio logo and product photos live in [`public/brand/`](public/brand) and
+[`public/products/`](public/products). The demo catalogue uses those local
+images; the real catalogue reads images from Shopify. `/public/placeholders/`
+holds labeled SVGs (`square.svg`, `photo.svg`, `portrait.svg`) used as
+fallbacks. Every image is rendered with a fixed aspect ratio so swapping it
+causes no layout shift.
 
 ---
 
@@ -394,8 +393,7 @@ rendered with a fixed aspect ratio so swapping it causes no layout shift.
 
 ## Brand
 
-Palette: Ink `#3B2A24`, Terracotta `#A64C26` (deep `#8F3F1F`), Mustard
-`#E8B33B` / `#C9922B` (text `#7A5C18`), Cream `#F7E9D7`, Blush `#E89A73`,
-Warm gray `#6B5147`. Terracotta was darkened from `#C96A43` so cream text and
-links clear WCAG AA. Headings use Fraunces (serif fallback Georgia); body uses
-Inter.
+Palette from the studio logo: Ink `#2B2225`, Rose `#8F4F57` (deep `#7A4149`),
+Petal `#F6CAE8`, Blush `#D8A0B5`, Ivory `#FBF7F3`, Shell `#FFFAF7`, Mauve
+`#6D5A61` and Plum `#4A343B`. The wool UI uses a low-contrast knit texture,
+stitched borders and a yarn-dot rule; headings use Fraunces, body uses Inter.
