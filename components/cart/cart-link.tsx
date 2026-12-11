@@ -39,13 +39,13 @@ export function CartLink({ className }: { className?: string }) {
     <Link
       href="/cart"
       className={cn(
-        "rounded-pill px-3 py-1.5 text-sm font-medium hover:bg-ink/5",
+        "rounded-pill px-3 py-1.5 text-sm font-medium hover:bg-petal/40",
         className,
       )}
     >
       Cart
       {count ? (
-        <span className="ml-1.5 rounded-full bg-terracotta px-1.5 py-0.5 text-xs font-semibold text-cream">
+        <span className="ml-1.5 rounded-full bg-rose px-1.5 py-0.5 text-xs font-semibold text-ivory">
           {count}
         </span>
       ) : null}

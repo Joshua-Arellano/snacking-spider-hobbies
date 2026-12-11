@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { GalleryGrid } from "@/components/gallery/gallery-grid";
 import { ProductCard } from "@/components/shop/product-card";
 import { Alert } from "@/components/ui/alert";
@@ -8,7 +9,6 @@ import { Container } from "@/components/ui/container";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { getGalleryItems, getSiteSettings } from "@/lib/content";
 import { getFeaturedProducts } from "@/lib/shopify/products";
-import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -29,58 +29,72 @@ export default async function HomePage() {
 
   return (
     <>
-      <section className="relative overflow-hidden border-b border-ink/10 bg-cream">
-        <Container className="grid items-center gap-10 py-14 sm:py-20 lg:grid-cols-[1.1fr_0.9fr]">
+      <section className="relative overflow-hidden border-b border-rose/15 bg-shell">
+        <div aria-hidden className="wool-texture absolute inset-0 opacity-70" />
+        <div
+          aria-hidden
+          className="absolute -right-24 top-8 size-96 rounded-full bg-petal/40 blur-3xl"
+        />
+        <Container className="relative grid items-center gap-12 py-16 sm:py-24 lg:grid-cols-[1.05fr_0.95fr]">
           <div>
-            <p className="mb-3 inline-flex rounded-pill bg-mustard/30 px-4 py-1 text-sm font-semibold text-ochre">
-              One maker · one hook
+            <p className="inline-flex items-center gap-2 rounded-pill border border-rose/20 bg-ivory/80 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-rose-deep">
+              <span className="size-1.5 rounded-full bg-rose" />
+              Amigurumi &amp; crochet, made by hand
             </p>
-            <h1 className="text-4xl leading-tight sm:text-5xl">
-              Handmade crochet for people who love soft, strange, wonderful
-              things.
+            <h1 className="mt-6 text-4xl leading-[1.05] sm:text-6xl">
+              Soft, strange, and{" "}
+              <em className="italic text-rose">stitched by hand</em>.
             </h1>
-            <p className="mt-5 max-w-xl text-lg text-warmgray">
-              {settings.tagline} Browse ready-made pieces, or commission
-              something made just for you.
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-mauve">
+              {settings.tagline} Browse what is ready, or bring me an idea for a
+              commission — a character, a palette, a half-formed thought.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-9 flex flex-wrap gap-3">
               <ButtonLink href="/shop" size="lg">
-                Shop the collection
+                Shop ready pieces
               </ButtonLink>
               <ButtonLink href="/commissions" variant="accent" size="lg">
                 Start a commission
               </ButtonLink>
             </div>
-            <p className="mt-6 text-sm text-warmgray">
-              Ships within the United States · Made to order · Repairs
-              welcome
-            </p>
+            <div className="mt-8 flex items-center gap-3 text-sm text-mauve">
+              <span aria-hidden className="yarn-rule w-12 shrink-0" />
+              <p>Made in small batches · Ships within the United States</p>
+            </div>
           </div>
 
           <div className="relative mx-auto w-full max-w-md">
-            <div className="absolute inset-0 -z-10 rounded-[3rem] bg-mustard/20 blur-2xl" />
-            <Image
-              src="/logo-512.png"
-              alt="The Snacking Spider mascot nibbling yarn from a ball"
-              width={512}
-              height={512}
-              priority
-              className="mx-auto w-full max-w-sm"
+            <div
+              aria-hidden
+              className="absolute -inset-5 rounded-[3.5rem] bg-petal/50 blur-2xl"
             />
+            <div className="relative overflow-hidden rounded-[2.5rem] border border-rose/20 bg-[#FDD6F6] p-4 shadow-[0_40px_80px_-50px_rgb(74_52_59_/_0.7)]">
+              <Image
+                src="/brand/logo.png"
+                alt="The Snacking Spider mascot nibbling yarn from a ball"
+                width={1200}
+                height={888}
+                priority
+                className="w-full rounded-[1.9rem]"
+              />
+              <p className="pb-2 pt-3 text-center text-[11px] font-semibold uppercase tracking-[0.22em] text-rose-deep">
+                One maker · one hook · a lot of yarn
+              </p>
+            </div>
           </div>
         </Container>
       </section>
 
-      <Section>
+      <Section className="relative">
         <Container>
           <div className="flex flex-wrap items-end justify-between gap-4">
             <SectionHeading
               eyebrow="Fresh from the hook"
-              title="Featured pieces"
-              description="A few favourites from the shop. Everything can be made in your colours."
+              title="Ready to go home"
+              description="A few favourites from the shop. Everything can be remade in your colours."
             />
             <ButtonLink href="/shop" variant="outline">
-              View all products
+              View all pieces
             </ButtonLink>
           </div>
 
@@ -89,26 +103,30 @@ export default async function HomePage() {
               The product feed could not be loaded. Refresh in a moment.
             </Alert>
           ) : (
-          <div className="mt-10 grid grid-cols-2 gap-x-5 gap-y-10 lg:grid-cols-4">
-            {featured.map((product, index) => (
-              <ProductCard
-                key={product.id}
-                product={product}
-                priority={index === 0}
-              />
-            ))}
-          </div>
+            <div className="mt-10 grid grid-cols-2 gap-x-5 gap-y-8 lg:grid-cols-4">
+              {featured.map((product, index) => (
+                <ProductCard
+                  key={product.id}
+                  product={product}
+                  priority={index === 0}
+                />
+              ))}
+            </div>
           )}
         </Container>
       </Section>
 
-      <section className="border-y border-ink/10 bg-terracotta text-cream">
-        <Container className="grid items-center gap-8 py-14 sm:py-16 lg:grid-cols-[1.4fr_1fr]">
+      <section className="relative overflow-hidden border-y border-rose/15 bg-plum text-ivory">
+        <div aria-hidden className="wool-texture absolute inset-0 opacity-40" />
+        <Container className="relative grid items-center gap-8 py-16 sm:py-20 lg:grid-cols-[1.35fr_1fr]">
           <div>
-            <h2 className="text-3xl text-cream sm:text-4xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-petal">
+              Commissions open
+            </p>
+            <h2 className="mt-3 max-w-xl text-3xl text-ivory sm:text-4xl">
               Have an idea that doesn&apos;t exist yet?
             </h2>
-            <p className="mt-4 max-w-xl text-cream">
+            <p className="mt-4 max-w-xl text-ivory/75">
               Commissions are the heart of what I do. Tell me about your
               character, your palette and your deadline — I&apos;ll handle the
               rest and send photos along the way.
@@ -122,7 +140,7 @@ export default async function HomePage() {
               href="/portfolio"
               variant="outline"
               size="lg"
-              className="border-cream/40 text-cream hover:bg-cream/10"
+              className="border-ivory/35 text-ivory hover:bg-ivory/10"
             >
               See past work
             </ButtonLink>
@@ -130,13 +148,13 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <Section>
+      <Section className="border-b border-rose/15 bg-shell">
         <Container>
           <div className="flex flex-wrap items-end justify-between gap-4">
             <SectionHeading
               eyebrow="The gallery"
               title="Recent makes"
-              description="Little windows into the studio. Tap any piece to see it larger."
+              description="Real pieces, photographed in the studio. Tap any make to see it larger."
             />
             <ButtonLink href="/gallery" variant="outline">
               Open the gallery
@@ -150,10 +168,11 @@ export default async function HomePage() {
 
       <Section className="pb-20">
         <Container>
-          <div className="grid gap-6 rounded-card border border-ink/10 bg-cream-light p-8 sm:grid-cols-2 sm:p-10">
-            <div>
+          <div className="grid gap-6 sm:grid-cols-2">
+            <div className="stitched rounded-[1.75rem] bg-ivory p-8">
+              <div aria-hidden className="yarn-rule mb-5 w-16" />
               <h2 className="text-2xl">Tip the yarn fund</h2>
-              <p className="mt-3 text-warmgray">
+              <p className="mt-3 text-mauve">
                 {settings.donation_note ??
                   "Every tip goes straight into yarn, stuffing and shipping supplies."}
               </p>
@@ -161,22 +180,23 @@ export default async function HomePage() {
                 Donate
               </ButtonLink>
             </div>
-            <div>
-              <h2 className="text-2xl">Get the studio notes</h2>
-              <p className="mt-3 text-warmgray">
-                Occasional emails about new pieces, patterns and behind-the-scenes
-                builds. No spam, ever.
+            <div className="stitched rounded-[1.75rem] bg-petal/35 p-8">
+              <div aria-hidden className="yarn-rule mb-5 w-16" />
+              <h2 className="text-2xl">Studio notes</h2>
+              <p className="mt-3 text-mauve">
+                Occasional emails about new pieces and works in
+                progress. No spam, ever.
               </p>
               <ButtonLink href="/blog" variant="outline" className="mt-5">
                 Read the build log
               </ButtonLink>
             </div>
           </div>
-          <p className="mt-6 text-center text-sm text-warmgray">
+          <p className="mt-8 text-center text-sm text-mauve">
             Questions first?{" "}
             <Link
               href="/contact"
-              className="text-terracotta underline underline-offset-2"
+              className="text-rose underline decoration-rose/40 underline-offset-4"
             >
               Send me a message
             </Link>

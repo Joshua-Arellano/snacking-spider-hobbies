@@ -35,7 +35,7 @@ export default async function DonatePage() {
     <Container className="max-w-3xl py-12 sm:py-16">
       <header>
         <h1 className="text-4xl sm:text-5xl">Tip the yarn fund</h1>
-        <p className="mt-4 text-lg text-warmgray">
+        <p className="mt-4 text-lg text-mauve">
           {settings.donation_note ??
             "Every tip goes straight into yarn, stuffing and shipping supplies."}
         </p>
@@ -44,7 +44,7 @@ export default async function DonatePage() {
       {variants.length > 0 ? (
         <div className="mt-10">
           <DonationTiers variants={variants} currency={currency} />
-          <p className="mt-4 text-sm text-warmgray">
+          <p className="mt-4 text-sm text-mauve">
             Donations are not physical products — nothing ships and no tax is
             charged. You&apos;ll still check out securely through Shopify.
           </p>
@@ -59,9 +59,9 @@ export default async function DonatePage() {
         </Alert>
       )}
 
-      <div className="mt-12 rounded-card border border-ink/10 bg-cream-light p-6">
+      <div className="mt-12 rounded-card border border-rose/15 bg-shell p-6">
         <h2 className="font-serif text-2xl">Prefer a custom amount?</h2>
-        <p className="mt-2 text-warmgray">
+        <p className="mt-2 text-mauve">
           Larger contributions and gift cards can be arranged by email — or
           commission a piece instead, which supports the studio too.
         </p>

@@ -58,7 +58,7 @@ export default async function CommissionStatusPage({ params }: Props) {
 
   return (
     <Container className="max-w-3xl py-12 sm:py-16">
-      <p className="text-sm text-warmgray">
+      <p className="text-sm text-mauve">
         Request submitted {formatDate(commission.created_at)}
       </p>
       <h1 className="mt-2 text-4xl">Hi {commission.name}</h1>
@@ -67,7 +67,7 @@ export default async function CommissionStatusPage({ params }: Props) {
         <Badge tone={statusTones[commission.status]}>
           {statusLabels[commission.status]}
         </Badge>
-        <p className="text-sm text-warmgray">
+        <p className="text-sm text-mauve">
           {statusDescriptions[commission.status]}
         </p>
       </div>
@@ -80,8 +80,8 @@ export default async function CommissionStatusPage({ params }: Props) {
               aria-current={index === currentIndex ? "step" : undefined}
               className={
                 index <= currentIndex
-                  ? "rounded-pill bg-terracotta/15 px-3 py-1 text-xs font-medium text-terracotta-deep"
-                  : "rounded-pill bg-ink/5 px-3 py-1 text-xs text-warmgray"
+                  ? "rounded-pill bg-rose/15 px-3 py-1 text-xs font-medium text-rose-deep"
+                  : "rounded-pill bg-rose/5 px-3 py-1 text-xs text-mauve"
               }
             >
               <span className="sr-only">
@@ -98,9 +98,9 @@ export default async function CommissionStatusPage({ params }: Props) {
       ) : null}
 
       {commission.status === "quoted" ? (
-        <div className="mt-8 rounded-card border border-mustard-dark/40 bg-mustard/15 p-5">
+        <div className="mt-8 rounded-card border border-petal-deep/40 bg-petal/15 p-5">
           <h2 className="font-serif text-xl">Your quote is ready</h2>
-          <p className="mt-1 text-sm text-warmgray">
+          <p className="mt-1 text-sm text-mauve">
             Check your email for the full quote, or see the latest message
             below. Accept when you&apos;re happy and I&apos;ll get started.
           </p>
@@ -112,19 +112,19 @@ export default async function CommissionStatusPage({ params }: Props) {
 
       <section className="mt-10">
         <h2 className="font-serif text-2xl">Your brief</h2>
-        <dl className="mt-4 divide-y divide-ink/10 rounded-card border border-ink/10 bg-cream-light">
+        <dl className="mt-4 divide-y divide-rose/15 rounded-card border border-rose/15 bg-shell">
           {details
             .filter((detail) => detail.value)
             .map((detail) => (
               <div key={detail.label} className="flex gap-4 px-5 py-3 text-sm">
-                <dt className="w-28 shrink-0 font-medium text-warmgray">
+                <dt className="w-28 shrink-0 font-medium text-mauve">
                   {detail.label}
                 </dt>
                 <dd className="whitespace-pre-line">{detail.value}</dd>
               </div>
             ))}
           <div className="px-5 py-3 text-sm">
-            <dt className="mb-1 font-medium text-warmgray">Notes</dt>
+            <dt className="mb-1 font-medium text-mauve">Notes</dt>
             <dd className="whitespace-pre-line">{commission.description}</dd>
           </div>
         </dl>
@@ -139,12 +139,12 @@ export default async function CommissionStatusPage({ params }: Props) {
                 {file.url ? (
                   <a
                     href={file.url}
-                    className="rounded-pill border border-ink/20 px-4 py-2 text-sm hover:bg-ink/5"
+                    className="rounded-pill border border-rose/25 px-4 py-2 text-sm hover:bg-rose/5"
                   >
                     {file.filename}
                   </a>
                 ) : (
-                  <span className="text-sm text-warmgray">{file.filename}</span>
+                  <span className="text-sm text-mauve">{file.filename}</span>
                 )}
               </li>
             ))}

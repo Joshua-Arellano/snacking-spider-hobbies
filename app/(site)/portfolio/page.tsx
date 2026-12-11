@@ -22,7 +22,7 @@ export default async function PortfolioPage() {
     <Container className="py-12 sm:py-16">
       <header className="max-w-2xl">
         <h1 className="text-4xl">Portfolio</h1>
-        <p className="mt-3 text-lg text-warmgray">
+        <p className="mt-3 text-lg text-mauve">
           A closer look at recent commissions and builds — the brief, the
           process and the finished piece.
         </p>
@@ -38,8 +38,8 @@ export default async function PortfolioPage() {
         <ul className="mt-10 grid gap-8 sm:grid-cols-2">
           {projects.map((project) => (
             <li key={project.id}>
-              <Link href={`/portfolio/${project.slug}`} className="group block">
-                <span className="relative block aspect-[4/3] overflow-hidden rounded-card border border-ink/10 bg-cream-light">
+              <Link href={`/portfolio/${project.slug}`} className="group block rounded-[1.5rem] border border-rose/15 bg-shell p-2 transition duration-300 hover:-translate-y-0.5 hover:border-rose/30 hover:shadow-[0_24px_45px_-38px_rgb(74_52_59_/_0.6)]">
+                <span className="relative block aspect-[4/3] overflow-hidden rounded-[1.1rem] bg-petal/25">
                   <Image
                     src={project.cover_image ?? "/placeholders/photo.svg"}
                     alt=""
@@ -48,11 +48,11 @@ export default async function PortfolioPage() {
                     className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                   />
                 </span>
-                <h2 className="mt-4 text-2xl group-hover:text-terracotta">
+                <h2 className="mt-4 text-2xl group-hover:text-rose">
                   {project.title}
                 </h2>
-                <p className="mt-2 text-warmgray">{project.summary}</p>
-                <span className="mt-3 flex flex-wrap gap-1.5">
+                <p className="mt-2 px-1 text-mauve">{project.summary}</p>
+                <span className="mt-3 flex flex-wrap gap-1.5 px-1 pb-1">
                   {project.tags.map((tag) => (
                     <Badge key={tag} tone="neutral">
                       {tag}

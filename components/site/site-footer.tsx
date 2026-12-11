@@ -27,16 +27,18 @@ export async function SiteFooter() {
   );
 
   return (
-    <footer className="mt-auto border-t border-ink/10 bg-cream-light">
+    <footer className="relative mt-auto overflow-hidden border-t border-rose/15 bg-plum text-ivory">
+      <div aria-hidden className="wool-texture absolute inset-0 opacity-20" />
+      <div className="relative">
       <Container className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="font-serif text-xl">{settings.title || site.name}</p>
-          <p className="mt-2 text-sm text-warmgray">
+          <p className="mt-2 text-sm text-ivory/70">
             Crochet, amigurumi and commissions from a one-person studio.
           </p>
           <a
             href={`mailto:${settings.contact_email}`}
-            className="mt-3 inline-block text-sm text-terracotta underline underline-offset-2"
+            className="mt-3 inline-block text-sm text-petal underline underline-offset-2"
           >
             {settings.contact_email}
           </a>
@@ -48,7 +50,7 @@ export async function SiteFooter() {
                     href={url}
                     target="_blank"
                     rel="noreferrer"
-                    className="capitalize text-warmgray underline underline-offset-2 hover:text-ink"
+                    className="capitalize text-ivory/70 underline underline-offset-2 hover:text-petal"
                   >
                     {name}
                   </a>
@@ -59,13 +61,13 @@ export async function SiteFooter() {
         </div>
 
         <nav aria-label="Explore">
-          <p className="text-sm font-semibold uppercase tracking-wide">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-petal">
             Explore
           </p>
           <ul className="mt-3 space-y-2 text-sm">
             {explore.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className="text-warmgray hover:text-ink">
+                <Link href={link.href} className="text-ivory/70 hover:text-petal">
                   {link.label}
                 </Link>
               </li>
@@ -74,11 +76,11 @@ export async function SiteFooter() {
         </nav>
 
         <nav aria-label="Help and policies">
-          <p className="text-sm font-semibold uppercase tracking-wide">Help</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-petal">Help</p>
           <ul className="mt-3 space-y-2 text-sm">
             {help.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className="text-warmgray hover:text-ink">
+                <Link href={link.href} className="text-ivory/70 hover:text-petal">
                   {link.label}
                 </Link>
               </li>
@@ -86,24 +88,25 @@ export async function SiteFooter() {
           </ul>
         </nav>
 
-        <div>
-          <p className="text-sm font-semibold uppercase tracking-wide">
+        <div className="rounded-[1.5rem] bg-ivory p-5 text-ink">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rose">
             Studio notes
           </p>
-          <p className="mt-3 text-sm text-warmgray">
+          <p className="mt-3 text-sm text-mauve">
             Occasional emails about new pieces and what is on the hook.
           </p>
           <NewsletterForm />
         </div>
       </Container>
 
-      <div className="border-t border-ink/10 py-4">
-        <Container className="flex flex-wrap items-center justify-between gap-2 text-xs text-warmgray">
+      <div className="border-t border-ivory/10 py-4">
+        <Container className="flex flex-wrap items-center justify-between gap-2 text-xs text-ivory/60">
           <p>
             © {new Date().getFullYear()} {settings.title || site.name}
           </p>
           <p>Made by hand, slowly.</p>
         </Container>
+      </div>
       </div>
     </footer>
   );

@@ -19,7 +19,7 @@ export default async function TestimonialsPage() {
     <Container className="py-12 sm:py-16">
       <header className="max-w-2xl">
         <h1 className="text-4xl">Kind words</h1>
-        <p className="mt-3 text-lg text-warmgray">
+        <p className="mt-3 text-lg text-mauve">
           The best part of this job is making people happy.
         </p>
       </header>
@@ -35,7 +35,7 @@ export default async function TestimonialsPage() {
           {testimonials.map((testimonial) => (
           <li
             key={testimonial.id}
-            className="flex flex-col rounded-card border border-ink/10 bg-cream-light p-6"
+            className="flex flex-col rounded-card border border-rose/15 bg-shell p-6"
           >
             <blockquote className="flex-1 font-serif text-lg leading-relaxed">
               “{testimonial.quote}”
@@ -50,11 +50,11 @@ export default async function TestimonialsPage() {
                   className="size-10 rounded-full object-cover"
                 />
               ) : (
-                <span className="flex size-10 items-center justify-center rounded-full bg-mustard/40 font-semibold text-ink">
+                <span className="flex size-10 items-center justify-center rounded-full bg-petal/40 font-semibold text-ink">
                   {testimonial.author.charAt(0)}
                 </span>
               )}
-              <span className="text-sm font-medium text-warmgray">
+              <span className="text-sm font-medium text-mauve">
                 {testimonial.author}
               </span>
             </div>

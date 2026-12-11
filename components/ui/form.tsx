@@ -2,7 +2,7 @@ import type { ComponentProps, ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 const CONTROL =
-  "w-full rounded-xl border border-ink/60 bg-cream px-3 py-2 text-sm text-ink placeholder:text-warmgray focus:border-terracotta focus:outline-none focus:ring-2 focus:ring-terracotta/30";
+  "w-full rounded-xl border border-ink/60 bg-ivory px-3 py-2 text-sm text-ink placeholder:text-mauve focus:border-rose focus:outline-none focus:ring-2 focus:ring-rose/30";
 
 export function Field({
   label,
@@ -24,13 +24,13 @@ export function Field({
       <label htmlFor={htmlFor} className="block text-sm font-medium">
         {label}
         {required ? (
-          <span className="ml-1 text-terracotta" aria-hidden="true">
+          <span className="ml-1 text-rose" aria-hidden="true">
             *
           </span>
         ) : null}
       </label>
       {children}
-      {hint ? <p className="text-xs text-warmgray">{hint}</p> : null}
+      {hint ? <p className="text-xs text-mauve">{hint}</p> : null}
     </div>
   );
 }

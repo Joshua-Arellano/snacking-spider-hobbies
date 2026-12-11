@@ -54,18 +54,18 @@ export default async function BlogPostPage({ params }: Props) {
 
   return (
     <Container className="max-w-3xl py-12 sm:py-16">
-      <nav className="text-sm text-warmgray">
-        <Link href="/blog" className="hover:text-terracotta">
+      <nav className="text-sm text-mauve">
+        <Link href="/blog" className="hover:text-rose">
           ← Build log
         </Link>
       </nav>
 
       <h1 className="mt-4 text-4xl sm:text-5xl">{post.title}</h1>
       {post.published_at ? (
-        <p className="mt-3 text-warmgray">{formatDate(post.published_at)}</p>
+        <p className="mt-3 text-mauve">{formatDate(post.published_at)}</p>
       ) : null}
 
-      <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-card border border-ink/10 bg-cream-light">
+      <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-card border border-rose/15 bg-shell">
         <Image
           src={post.cover_image ?? "/placeholders/photo.svg"}
           alt={post.title}

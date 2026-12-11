@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     description: site.description,
     images: [
       {
-        url: absoluteUrl("/og.png"),
+        url: absoluteUrl("/brand/og.png"),
         width: 1200,
         height: 630,
         alt: `${site.name} mascot nibbling yarn`,
@@ -62,17 +62,17 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${site.name} — Handmade crochet & commissions`,
     description: site.description,
-    images: [absoluteUrl("/og.png")],
+    images: [absoluteUrl("/brand/og.png")],
   },
   icons: {
-    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
-    apple: [{ url: "/logo-512.png", sizes: "512x512" }],
+    icon: [{ url: absoluteUrl("/brand/icon.png"), type: "image/png" }],
+    apple: [{ url: absoluteUrl("/brand/icon.png"), sizes: "512x512" }],
   },
   robots: { index: true, follow: true },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#F7E9D7",
+  themeColor: "#FBF7F3",
   colorScheme: "light",
 };
 
@@ -86,8 +86,8 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
     "@type": "Organization",
     name: settings.title || site.name,
     url: absoluteUrl(),
-    logo: absoluteUrl("/logo-512.png"),
-    image: absoluteUrl("/og.png"),
+    logo: absoluteUrl("/brand/logo.png"),
+    image: absoluteUrl("/brand/og.png"),
     description: site.description,
     email: settings.contact_email || site.contactEmail,
     sameAs: socials,
@@ -100,7 +100,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
       <body className="flex min-h-full flex-col">
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-ink focus:px-5 focus:py-2 focus:text-cream"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-ink focus:px-5 focus:py-2 focus:text-ivory"
         >
           Skip to content
         </a>

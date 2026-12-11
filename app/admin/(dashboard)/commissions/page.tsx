@@ -45,7 +45,7 @@ export default async function AdminCommissionsPage({
     <div className="space-y-6">
       <header>
         <h1 className="text-3xl">Commissions</h1>
-        <p className="mt-1 text-warmgray">
+        <p className="mt-1 text-mauve">
           The inbox. Reply, quote and update status here.
         </p>
       </header>
@@ -59,8 +59,8 @@ export default async function AdminCommissionsPage({
           href="/admin/commissions"
           className={
             !status
-              ? "rounded-pill bg-terracotta px-3 py-1.5 text-sm text-cream"
-              : "rounded-pill bg-ink/5 px-3 py-1.5 text-sm text-warmgray"
+              ? "rounded-pill bg-rose px-3 py-1.5 text-sm text-ivory"
+              : "rounded-pill bg-rose/5 px-3 py-1.5 text-sm text-mauve"
           }
         >
           All
@@ -71,8 +71,8 @@ export default async function AdminCommissionsPage({
             href={`/admin/commissions?status=${value}`}
             className={
               status === value
-                ? "rounded-pill bg-terracotta px-3 py-1.5 text-sm text-cream"
-                : "rounded-pill bg-ink/5 px-3 py-1.5 text-sm text-warmgray"
+                ? "rounded-pill bg-rose px-3 py-1.5 text-sm text-ivory"
+                : "rounded-pill bg-rose/5 px-3 py-1.5 text-sm text-mauve"
             }
           >
             {statusLabels[value]}
@@ -90,13 +90,13 @@ export default async function AdminCommissionsPage({
           {commissions.map((commission) => (
             <li key={commission.id}>
               <Link href={`/admin/commissions/${commission.id}`}>
-                <Card className="flex flex-wrap items-center justify-between gap-3 p-5 transition-colors hover:border-terracotta/40">
+                <Card className="flex flex-wrap items-center justify-between gap-3 p-5 transition-colors hover:border-rose/40">
                   <div>
                     <p className="font-medium">{commission.name}</p>
-                    <p className="text-sm text-warmgray">
+                    <p className="text-sm text-mauve">
                       {commission.item_type} · {commission.email}
                     </p>
-                    <p className="text-xs text-warmgray">
+                    <p className="text-xs text-mauve">
                       {formatDate(commission.created_at)}
                     </p>
                   </div>

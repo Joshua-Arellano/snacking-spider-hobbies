@@ -109,7 +109,7 @@ export function defaultSiteSettings(): SiteSettings {
   return {
     id: 1,
     title: site.name,
-    tagline: "Soft, strange and made by hand.",
+    tagline: "Small-batch amigurumi, made to be kept.",
     donation_note: null,
     contact_email: site.contactEmail,
     socials: {},

@@ -15,14 +15,14 @@ export default function ErrorPage({
 
   return (
     <Container className="flex min-h-[60vh] max-w-xl flex-col items-center justify-center py-20 text-center">
-      <p className="font-serif text-6xl text-terracotta">Oops</p>
+      <p className="font-serif text-6xl text-rose">Oops</p>
       <h1 className="mt-4 text-3xl">Something came undone</h1>
-      <p className="mt-3 text-warmgray">
+      <p className="mt-3 text-mauve">
         An unexpected error occurred. You can try again — if it keeps happening,
         please let me know.
       </p>
       {error.digest ? (
-        <p className="mt-2 text-xs text-warmgray">Reference: {error.digest}</p>
+        <p className="mt-2 text-xs text-mauve">Reference: {error.digest}</p>
       ) : null}
       <div className="mt-8 flex flex-wrap justify-center gap-3">
         <Button onClick={reset}>Try again</Button>

@@ -36,7 +36,7 @@ export function AcceptQuoteButton({ token }: { token: string }) {
   return (
     <div>
       {confirming ? (
-        <div className="rounded-card border border-terracotta/30 bg-cream-light p-4">
+        <div className="rounded-card border border-rose/30 bg-shell p-4">
           <p className="text-sm">
             Accepting confirms the quote and starts your commission. This cannot
             be undone from this page.
@@ -46,7 +46,7 @@ export function AcceptQuoteButton({ token }: { token: string }) {
               type="button"
               onClick={accept}
               disabled={busy}
-              className="rounded-pill bg-terracotta px-5 py-2.5 text-sm font-semibold text-cream disabled:opacity-60"
+              className="rounded-pill bg-rose px-5 py-2.5 text-sm font-semibold text-ivory disabled:opacity-60"
             >
               {busy ? "Accepting…" : "Yes, accept the quote"}
             </button>
@@ -54,7 +54,7 @@ export function AcceptQuoteButton({ token }: { token: string }) {
               type="button"
               onClick={() => setConfirming(false)}
               disabled={busy}
-              className="rounded-pill border border-ink/20 px-5 py-2.5 text-sm font-medium hover:bg-ink/5"
+              className="rounded-pill border border-rose/25 px-5 py-2.5 text-sm font-medium hover:bg-rose/5"
             >
               Cancel
             </button>
@@ -64,7 +64,7 @@ export function AcceptQuoteButton({ token }: { token: string }) {
         <button
           type="button"
           onClick={() => setConfirming(true)}
-          className="rounded-pill bg-terracotta px-5 py-2.5 text-sm font-semibold text-cream"
+          className="rounded-pill bg-rose px-5 py-2.5 text-sm font-semibold text-ivory"
         >
           Accept the quote
         </button>

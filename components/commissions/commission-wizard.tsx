@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Turnstile } from "@/components/site/turnstile";
 
 const FIELD =
-  "w-full rounded-xl border border-ink/60 bg-cream px-3 py-2 text-sm focus:border-terracotta focus:outline-none focus:ring-2 focus:ring-terracotta/30";
+  "w-full rounded-xl border border-ink/60 bg-ivory px-3 py-2 text-sm focus:border-rose focus:outline-none focus:ring-2 focus:ring-rose/30";
 const LABEL = "block text-sm font-medium";
 
 type Result =
@@ -83,11 +83,11 @@ export function CommissionWizard() {
     return (
       <div className="rounded-card border border-emerald-700/20 bg-emerald-600/10 p-6">
         <h2 className="font-serif text-2xl">Request received</h2>
-        <p className="mt-2 text-sm text-warmgray">{result.message}</p>
+        <p className="mt-2 text-sm text-mauve">{result.message}</p>
         {result.statusUrl ? (
           <Link
             href={result.statusUrl}
-            className="mt-4 inline-block rounded-pill bg-terracotta px-5 py-2.5 text-sm font-semibold text-cream"
+            className="mt-4 inline-block rounded-pill bg-rose px-5 py-2.5 text-sm font-semibold text-ivory"
           >
             Follow your commission
           </Link>
@@ -95,7 +95,7 @@ export function CommissionWizard() {
         <button
           type="button"
           onClick={() => setResult({ kind: "idle" })}
-          className="mt-4 block text-sm text-warmgray underline underline-offset-2"
+          className="mt-4 block text-sm text-mauve underline underline-offset-2"
         >
           Send another request
         </button>
@@ -218,7 +218,7 @@ export function CommissionWizard() {
               id="commission-colors"
               name="colors"
               maxLength={300}
-              placeholder="Mustard, cream, a little rust"
+              placeholder="Dusty rose, cream, a little sage"
               className={FIELD}
             />
           </div>
@@ -276,9 +276,9 @@ export function CommissionWizard() {
             type="file"
             accept="image/jpeg,image/png,image/webp,image/gif,image/avif"
             multiple
-            className="block w-full text-sm text-warmgray file:mr-3 file:rounded-pill file:border-0 file:bg-ink/5 file:px-4 file:py-2 file:text-sm file:font-medium"
+            className="block w-full text-sm text-mauve file:mr-3 file:rounded-pill file:border-0 file:bg-rose/5 file:px-4 file:py-2 file:text-sm file:font-medium"
           />
-          <p className="text-xs text-warmgray">
+          <p className="text-xs text-mauve">
             Up to 8 MB each. JPEG, PNG, WebP, GIF or AVIF. Hosts with a smaller
             request limit (Vercel defaults to 4.5 MB) need smaller files or a
             raised limit.
@@ -302,7 +302,7 @@ export function CommissionWizard() {
         <button
           type="submit"
           disabled={result.kind === "busy"}
-          className="rounded-pill bg-terracotta px-6 py-3 text-sm font-semibold text-cream disabled:opacity-60"
+          className="rounded-pill bg-rose px-6 py-3 text-sm font-semibold text-ivory disabled:opacity-60"
         >
           {result.kind === "busy" ? "Sending…" : "Send my request"}
         </button>

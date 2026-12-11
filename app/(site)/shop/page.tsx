@@ -7,13 +7,13 @@ import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { EmptyState } from "@/components/ui/feedback";
 import { getProducts, type ProductSort } from "@/lib/shopify/products";
-import { productCategories } from "@/lib/site";
+import { shopCategories } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/shop" },
   title: "Shop",
   description:
-    "Ready-made crochet pieces and digital patterns, plus made-to-order favourites.",
+    "Ready-made plushies, one-off creatures and made-to-order favourites.",
 };
 
 export const revalidate = 300;
@@ -29,7 +29,7 @@ export default async function ShopPage({
 }) {
   const params = await searchParams;
 
-  const category = productCategories.find(
+  const category = shopCategories.find(
     (value) => value.toLowerCase() === params.category?.toLowerCase(),
   );
   const sort = validSorts.find((value) => value === params.sort) ?? "featured";
@@ -39,13 +39,13 @@ export default async function ShopPage({
     <Container className="py-12 sm:py-16">
       <header className="max-w-2xl">
         <h1 className="text-4xl">Shop</h1>
-        <p className="mt-3 text-lg text-warmgray">
+        <p className="mt-3 text-lg text-mauve">
           Ready-made pieces ship within a few days. Made-to-order items are
           crocheted just for you.
         </p>
       </header>
 
-      <div className="mt-8">
+      <div className="mt-8 rounded-[1.5rem] border border-rose/15 bg-shell p-5">
         <ShopFilters category={category} sort={sort} q={q} />
       </div>
 
@@ -82,7 +82,7 @@ async function ShopResults({
 
   return (
     <>
-      <p className="mt-6 text-sm text-warmgray">
+      <p className="mt-6 text-sm text-mauve">
         {products.length} {products.length === 1 ? "piece" : "pieces"}
         {category ? ` in ${category}` : ""}
         {q ? ` matching “${q}”` : ""}.
@@ -120,13 +120,13 @@ function ShopSkeleton() {
   return (
     <div aria-busy="true" aria-live="polite">
       <span className="sr-only">Loading pieces…</span>
-      <div className="mt-6 h-5 w-32 animate-pulse rounded bg-ink/10" />
+      <div className="mt-6 h-5 w-32 animate-pulse rounded bg-rose/10" />
       <div className="mt-6 grid grid-cols-2 gap-x-5 gap-y-10 lg:grid-cols-4">
         {Array.from({ length: 8 }, (_, index) => (
           <div key={index} className="space-y-3">
-            <div className="aspect-square animate-pulse rounded-card bg-ink/5" />
-            <div className="h-4 w-3/4 animate-pulse rounded bg-ink/10" />
-            <div className="h-4 w-1/3 animate-pulse rounded bg-ink/5" />
+            <div className="aspect-square animate-pulse rounded-card bg-rose/5" />
+            <div className="h-4 w-3/4 animate-pulse rounded bg-rose/10" />
+            <div className="h-4 w-1/3 animate-pulse rounded bg-rose/5" />
           </div>
         ))}
       </div>

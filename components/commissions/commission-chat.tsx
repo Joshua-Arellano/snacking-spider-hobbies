@@ -88,8 +88,8 @@ export function CommissionChat({
   }
 
   return (
-    <div className="rounded-card border border-ink/10 bg-cream-light">
-      <div className="border-b border-ink/10 px-5 py-3">
+    <div className="rounded-card border border-rose/15 bg-shell">
+      <div className="border-b border-rose/15 px-5 py-3">
         <h2 className="font-serif text-xl">
           {viewer === "owner" ? "Conversation" : "Messages with the studio"}
         </h2>
@@ -102,7 +102,7 @@ export function CommissionChat({
         aria-label="Messages"
       >
         {messages.length === 0 ? (
-          <p className="text-sm text-warmgray">
+          <p className="text-sm text-mauve">
             No messages yet. Ask a question or add a detail.
           </p>
         ) : (
@@ -116,8 +116,8 @@ export function CommissionChat({
                 <div
                   className={
                     mine
-                      ? "max-w-[85%] rounded-card rounded-br-sm bg-terracotta px-4 py-2 text-sm text-cream"
-                      : "max-w-[85%] rounded-card rounded-bl-sm bg-cream px-4 py-2 text-sm"
+                      ? "max-w-[85%] rounded-card rounded-br-sm bg-rose px-4 py-2 text-sm text-ivory"
+                      : "max-w-[85%] rounded-card rounded-bl-sm bg-ivory px-4 py-2 text-sm"
                   }
                 >
                   <span className="sr-only">
@@ -127,8 +127,8 @@ export function CommissionChat({
                   <p
                     className={
                       mine
-                        ? "mt-1 text-[11px] text-cream"
-                        : "mt-1 text-[11px] text-warmgray"
+                        ? "mt-1 text-[11px] text-ivory"
+                        : "mt-1 text-[11px] text-mauve"
                     }
                   >
                     {new Date(message.created_at).toLocaleTimeString("en-US", {
@@ -144,7 +144,7 @@ export function CommissionChat({
         <div ref={bottom} />
       </div>
 
-      <form onSubmit={send} className="border-t border-ink/10 p-4">
+      <form onSubmit={send} className="border-t border-rose/15 p-4">
         <label htmlFor="chat-message" className="sr-only">
           Message
         </label>
@@ -155,7 +155,7 @@ export function CommissionChat({
           maxLength={2000}
           rows={3}
           placeholder="Write a message…"
-          className="w-full rounded-xl border border-ink/60 bg-cream px-3 py-2 text-sm focus:border-terracotta focus:outline-none focus:ring-2 focus:ring-terracotta/30"
+          className="w-full rounded-xl border border-ink/60 bg-ivory px-3 py-2 text-sm focus:border-rose focus:outline-none focus:ring-2 focus:ring-rose/30"
         />
         <div className="mt-2 flex items-center justify-between gap-3">
           <p aria-live="polite" className="text-sm text-red-800">
@@ -164,7 +164,7 @@ export function CommissionChat({
           <button
             type="submit"
             disabled={busy || !text.trim()}
-            className="rounded-pill bg-ink px-5 py-2 text-sm font-semibold text-cream disabled:opacity-60"
+            className="rounded-pill bg-ink px-5 py-2 text-sm font-semibold text-ivory disabled:opacity-60"
           >
             {busy ? "Sending…" : "Send"}
           </button>

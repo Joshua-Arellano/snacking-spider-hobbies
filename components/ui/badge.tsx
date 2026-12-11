@@ -5,10 +5,10 @@ import type { StatusTone } from "@/lib/commission-status";
 export type BadgeTone = StatusTone | "muted";
 
 const TONES: Record<BadgeTone, string> = {
-  neutral: "bg-ink/5 text-warmgray",
-  muted: "bg-ink/5 text-warmgray",
-  mustard: "bg-mustard/30 text-ink",
-  terracotta: "bg-terracotta/15 text-terracotta-deep",
+  neutral: "bg-rose/5 text-mauve",
+  muted: "bg-rose/5 text-mauve",
+  petal: "bg-petal/30 text-ink",
+  rose: "bg-rose/15 text-rose-deep",
   success: "bg-emerald-600/10 text-emerald-800",
   warning: "bg-amber-500/20 text-amber-900",
   error: "bg-red-600/10 text-red-800",

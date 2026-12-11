@@ -27,13 +27,14 @@ export function SectionHeading({
   return (
     <div className={cn("max-w-2xl", className)}>
       {eyebrow ? (
-        <p className="text-sm font-semibold uppercase tracking-wide text-terracotta">
+        <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-rose">
+          <span aria-hidden className="h-px w-8 bg-rose/40" />
           {eyebrow}
         </p>
       ) : null}
-      <h2 className="mt-1 text-3xl sm:text-4xl">{title}</h2>
+      <h2 className="mt-2 text-3xl sm:text-4xl">{title}</h2>
       {description ? (
-        <p className="mt-3 text-warmgray">{description}</p>
+        <p className="mt-3 max-w-xl text-mauve">{description}</p>
       ) : null}
     </div>
   );

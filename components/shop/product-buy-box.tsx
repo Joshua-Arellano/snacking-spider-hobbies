@@ -13,7 +13,7 @@ export function ProductBuyBox({ product }: { product: Product }) {
   >({ kind: "idle" });
 
   if (!variant) {
-    return <p className="text-warmgray">This product is not available right now.</p>;
+    return <p className="text-mauve">This product is not available right now.</p>;
   }
 
   async function add() {
@@ -67,7 +67,7 @@ export function ProductBuyBox({ product }: { product: Product }) {
               if (next) setVariant(next);
               setStatus({ kind: "idle" });
             }}
-            className="w-full rounded-xl border border-ink/60 bg-cream px-3 py-2 text-sm focus:border-terracotta focus:outline-none"
+            className="w-full rounded-xl border border-ink/60 bg-ivory px-3 py-2 text-sm focus:border-rose focus:outline-none"
           >
             {product.variants.map((candidate) => (
               <option
@@ -99,7 +99,7 @@ export function ProductBuyBox({ product }: { product: Product }) {
                 Math.max(1, Math.min(99, Number(event.target.value) || 1)),
               )
             }
-            className="w-20 rounded-xl border border-ink/60 bg-cream px-3 py-2 text-sm focus:border-terracotta focus:outline-none"
+            className="w-20 rounded-xl border border-ink/60 bg-ivory px-3 py-2 text-sm focus:border-rose focus:outline-none"
           />
         </div>
 
@@ -107,7 +107,7 @@ export function ProductBuyBox({ product }: { product: Product }) {
           type="button"
           onClick={add}
           disabled={!variant.availableForSale || status.kind === "busy"}
-          className="rounded-pill bg-terracotta px-6 py-2.5 text-sm font-semibold text-cream disabled:cursor-not-allowed disabled:opacity-60"
+          className="rounded-pill bg-rose px-6 py-2.5 text-sm font-semibold text-ivory disabled:cursor-not-allowed disabled:opacity-60"
         >
           {variant.availableForSale
             ? status.kind === "busy"
@@ -132,7 +132,7 @@ export function ProductBuyBox({ product }: { product: Product }) {
         ) : null}
       </div>
 
-      <p className="text-sm text-warmgray">
+      <p className="text-sm text-mauve">
         Checkout is handled securely by Shopify. Card details never touch this
         site.
       </p>

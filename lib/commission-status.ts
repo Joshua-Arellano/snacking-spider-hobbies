@@ -2,8 +2,8 @@ import type { CommissionStatus } from "@/lib/validation/commission";
 
 export type StatusTone =
   | "neutral"
-  | "mustard"
-  | "terracotta"
+  | "petal"
+  | "rose"
   | "success"
   | "warning"
   | "error"
@@ -22,9 +22,9 @@ export const statusLabels: Record<CommissionStatus, string> = {
 
 export const statusTones: Record<CommissionStatus, StatusTone> = {
   pending: "warning",
-  quoted: "mustard",
+  quoted: "petal",
   accepted: "info",
-  in_progress: "terracotta",
+  in_progress: "rose",
   ready: "success",
   shipped: "success",
   completed: "neutral",

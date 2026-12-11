@@ -23,7 +23,7 @@ export default async function BlogPage() {
     <Container className="py-12 sm:py-16">
       <header className="max-w-2xl">
         <h1 className="text-4xl">Build log</h1>
-        <p className="mt-3 text-lg text-warmgray">
+        <p className="mt-3 text-lg text-mauve">
           Notes from the studio — what I&apos;m making, what I&apos;m learning
           and what went wrong this week.
         </p>
@@ -35,8 +35,8 @@ export default async function BlogPage() {
         <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {posts.map((post) => (
             <li key={post.id}>
-              <Link href={`/blog/${post.slug}`} className="group block">
-                <span className="relative block aspect-[16/10] overflow-hidden rounded-card border border-ink/10 bg-cream-light">
+              <Link href={`/blog/${post.slug}`} className="group block rounded-[1.5rem] border border-rose/15 bg-shell p-2 transition duration-300 hover:-translate-y-0.5 hover:border-rose/30 hover:shadow-[0_24px_45px_-38px_rgb(74_52_59_/_0.6)]">
+                <span className="relative block aspect-[16/10] overflow-hidden rounded-[1.1rem] bg-petal/25">
                   <Image
                     src={post.cover_image ?? "/placeholders/photo.svg"}
                     alt=""
@@ -46,11 +46,11 @@ export default async function BlogPage() {
                   />
                 </span>
                 {post.published_at ? (
-                  <Badge tone="neutral" className="mt-3">
+                  <Badge tone="neutral" className="ml-1 mt-3">
                     {formatDate(post.published_at)}
                   </Badge>
                 ) : null}
-                <h2 className="mt-2 text-xl group-hover:text-terracotta">
+                <h2 className="mt-2 text-xl group-hover:text-rose">
                   {post.title}
                 </h2>
               </Link>

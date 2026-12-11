@@ -1,16 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #3b2a24;
-  --color-terracotta: #a64c26;
-  --color-terracotta-deep: #8f3f1f;
-  --color-mustard: #e8b33b;
-  --color-mustard-dark: #c9922b;
-  --color-ochre: #7a5c18;
-  --color-cream: #f7e9d7;
-  --color-cream-light: #fdf6ec;
-  --color-blush: #e89a73;
-  --color-warmgray: #6b5147;
+  --color-ink: #2b2225;
+  --color-rose: #8f4f57;
+  --color-rose-deep: #7a4149;
+  --color-petal: #f6cae8;
+  --color-petal-deep: #e6b3d6;
+  --color-ivory: #fbf7f3;
+  --color-shell: #fffaf7;
+  --color-blush: #d8a0b5;
+  --color-mauve: #6d5a61;
+  --color-plum: #4a343b;
+  --color-sage: #7f927a;
 
   --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
@@ -26,7 +27,20 @@
   }
 
   body {
-    @apply bg-cream text-ink font-sans antialiased;
+    @apply bg-ivory text-ink font-sans antialiased;
+    background-image:
+      repeating-linear-gradient(
+        45deg,
+        transparent 0 18px,
+        rgb(143 79 87 / 0.035) 18px 20px,
+        transparent 20px 38px
+      ),
+      repeating-linear-gradient(
+        -45deg,
+        transparent 0 18px,
+        rgb(216 160 181 / 0.06) 18px 20px,
+        transparent 20px 38px
+      );
   }
 
   h1,
@@ -42,7 +56,12 @@
   }
 
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-terracotta;
+    @apply outline-2 outline-offset-2 outline-rose;
+  }
+
+  ::selection {
+    background: var(--color-petal);
+    color: var(--color-ink);
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -60,6 +79,37 @@
 }
 
 @layer components {
+  .wool-texture {
+    background-image:
+      repeating-linear-gradient(
+        45deg,
+        transparent 0 14px,
+        rgb(143 79 87 / 0.06) 14px 16px,
+        transparent 16px 30px
+      ),
+      repeating-linear-gradient(
+        -45deg,
+        transparent 0 14px,
+        rgb(216 160 181 / 0.1) 14px 16px,
+        transparent 16px 30px
+      );
+  }
+
+  .stitched {
+    border: 1px dashed rgb(143 79 87 / 0.35);
+  }
+
+  .yarn-rule {
+    height: 10px;
+    background-image: radial-gradient(
+      circle at 5px 5px,
+      var(--color-blush) 2px,
+      transparent 2.5px
+    );
+    background-size: 10px 10px;
+    opacity: 0.55;
+  }
+
   .prose-warm {
     @apply text-ink/90 leading-relaxed;
   }
@@ -79,7 +129,7 @@
     @apply my-4 list-disc space-y-2 pl-6;
   }
   .prose-warm a {
-    @apply text-terracotta underline underline-offset-2 hover:text-terracotta-deep;
+    @apply text-rose underline underline-offset-2 hover:text-rose-deep;
   }
 }
 

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { productCategories } from "@/lib/site";
+import { shopCategories } from "@/lib/site";
 
 const SORTS = [
   { value: "featured", label: "Featured" },
@@ -9,7 +9,7 @@ const SORTS = [
 ];
 
 const CONTROL =
-  "w-full rounded-xl border border-ink/60 bg-cream px-3 py-2 text-sm focus:border-terracotta focus:outline-none focus:ring-2 focus:ring-terracotta/30";
+  "w-full rounded-xl border border-ink/60 bg-ivory px-3 py-2 text-sm focus:border-rose focus:outline-none focus:ring-2 focus:ring-rose/30";
 
 export function ShopFilters({
   category,
@@ -35,7 +35,7 @@ export function ShopFilters({
           className={CONTROL}
         >
           <option value="">Everything</option>
-          {productCategories.map((value) => (
+          {shopCategories.map((value) => (
             <option key={value} value={value}>
               {value}
             </option>
@@ -70,14 +70,14 @@ export function ShopFilters({
           name="q"
           type="search"
           defaultValue={q ?? ""}
-          placeholder="Pumpkin, blanket, pattern…"
+          placeholder="Mushroom, fox, plush…"
           className={CONTROL}
         />
       </div>
 
       <button
         type="submit"
-        className="rounded-pill bg-ink px-5 py-2.5 text-sm font-semibold text-cream"
+        className="rounded-pill bg-ink px-5 py-2.5 text-sm font-semibold text-ivory"
       >
         Apply
       </button>
@@ -85,7 +85,7 @@ export function ShopFilters({
       {filtered ? (
         <Link
           href="/shop"
-          className="rounded-pill border border-ink/20 px-5 py-2.5 text-center text-sm font-medium hover:bg-ink/5"
+          className="rounded-pill border border-rose/25 px-5 py-2.5 text-center text-sm font-medium hover:bg-rose/5"
         >
           Clear
         </Link>

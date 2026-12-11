@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/faq" },
   title: "FAQ",
   description:
-    "Answers about commissions, shipping, returns, patterns and working with Snacking Spider Hobbies.",
+    "Answers about commissions, shipping, returns and working with Snacking Spider Hobbies.",
 };
 
 export const revalidate = 300;
@@ -20,11 +20,11 @@ export default async function FaqPage() {
     <Container className="max-w-3xl py-12 sm:py-16">
       <header>
         <h1 className="text-4xl">Frequently asked questions</h1>
-        <p className="mt-3 text-lg text-warmgray">
+        <p className="mt-3 text-lg text-mauve">
           Everything I get asked most often. Still stuck?{" "}
           <a
             href="/contact"
-            className="text-terracotta underline underline-offset-2"
+            className="text-rose underline underline-offset-2"
           >
             Send me a message
           </a>
@@ -35,21 +35,21 @@ export default async function FaqPage() {
       {faqs.length === 0 ? (
         <EmptyState title="No questions yet" className="mt-10" />
       ) : (
-        <div className="mt-10 divide-y divide-ink/10 rounded-card border border-ink/10 bg-cream-light">
+        <div className="mt-10 divide-y divide-rose/15 rounded-card border border-rose/15 bg-shell">
           {faqs.map((faq) => (
             <details key={faq.id} className="group px-5 py-4">
               <summary className="cursor-pointer list-none font-medium">
                 <span className="flex items-center justify-between gap-4">
                   {faq.question}
-                  <span aria-hidden className="text-terracotta group-open:hidden">
+                  <span aria-hidden className="text-rose group-open:hidden">
                     +
                   </span>
-                  <span aria-hidden className="hidden text-terracotta group-open:inline">
+                  <span aria-hidden className="hidden text-rose group-open:inline">
                     −
                   </span>
                 </span>
               </summary>
-              <p className="mt-3 text-warmgray">{faq.answer}</p>
+              <p className="mt-3 text-mauve">{faq.answer}</p>
             </details>
           ))}
         </div>
