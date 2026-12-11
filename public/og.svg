@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="ssOgTitle ssOgDesc">
+  <title id="ssOgTitle">Snacking Spider Hobbies</title>
+  <desc id="ssOgDesc">Crochet, commissions and cozy handmade things.</desc>
+
+  <rect width="1200" height="630" fill="#F7E9D7"/>
+  <circle cx="1060" cy="90" r="150" fill="#E8B33B" opacity="0.25"/>
+  <circle cx="120" cy="560" r="180" fill="#C96A43" opacity="0.12"/>
+
+  <g transform="translate(70 120) scale(1.5)">
+    <g stroke="#3B2A24" stroke-width="9" stroke-linecap="round" fill="none">
+      <path d="M118 100 Q84 76 54 98"/>
+      <path d="M116 120 Q64 112 44 138"/>
+      <path d="M116 142 Q60 152 48 180"/>
+      <path d="M118 160 Q80 186 70 214"/>
+      <path d="M162 100 Q196 76 226 98"/>
+      <path d="M164 120 Q216 112 236 138"/>
+      <path d="M164 142 Q220 152 232 180"/>
+      <path d="M162 160 Q200 186 210 214"/>
+    </g>
+    <circle cx="50" cy="206" r="30" fill="#E8B33B" stroke="#3B2A24" stroke-width="4"/>
+    <clipPath id="ssOgBallClip">
+      <circle cx="50" cy="206" r="28"/>
+    </clipPath>
+    <g clip-path="url(#ssOgBallClip)" fill="none" stroke="#C9922B" stroke-width="4" stroke-linecap="round">
+      <path d="M26 188 Q50 206 74 188"/>
+      <path d="M24 206 Q50 226 76 206"/>
+      <path d="M36 182 Q22 206 36 230"/>
+      <path d="M64 182 Q78 206 64 230"/>
+    </g>
+    <ellipse cx="140" cy="152" rx="54" ry="58" fill="#C96A43" stroke="#3B2A24" stroke-width="4"/>
+    <circle cx="140" cy="92" r="32" fill="#D97A4E" stroke="#3B2A24" stroke-width="4"/>
+    <circle cx="114" cy="104" r="7" fill="#E89A73" opacity="0.7"/>
+    <circle cx="166" cy="104" r="7" fill="#E89A73" opacity="0.7"/>
+    <circle cx="126" cy="86" r="8" fill="#3B2A24"/>
+    <circle cx="154" cy="86" r="8" fill="#3B2A24"/>
+    <circle cx="123" cy="83" r="2.6" fill="#FFF6EA"/>
+    <circle cx="151" cy="83" r="2.6" fill="#FFF6EA"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M72 188 C 108 190, 118 154, 132 130" stroke="#3B2A24" stroke-width="9"/>
+      <path d="M72 188 C 108 190, 118 154, 132 130" stroke="#E8B33B" stroke-width="5"/>
+      <path d="M140 136 C 146 142, 150 148, 153 156" stroke="#3B2A24" stroke-width="9"/>
+      <path d="M140 136 C 146 142, 150 148, 153 156" stroke="#E8B33B" stroke-width="5"/>
+      <path d="M153 156 L149 162" stroke="#E8B33B" stroke-width="4"/>
+      <path d="M153 156 L158 160" stroke="#E8B33B" stroke-width="4"/>
+    </g>
+  </g>
+
+  <text x="520" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" fill="#3B2A24">Snacking Spider</text>
+  <text x="520" y="392" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" fill="#C96A43">Hobbies</text>
+  <text x="524" y="462" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#6B5147">Crochet, commissions &amp; cozy handmade things</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="ssIconTitle">
+  <title id="ssIconTitle">Snacking Spider Hobbies icon</title>
+  <rect width="64" height="64" rx="14" fill="#F7E9D7"/>
+  <g stroke="#3B2A24" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M30 24 Q18 17 9 23"/>
+    <path d="M29 30 Q14 27 7 33"/>
+    <path d="M29 36 Q14 38 9 44"/>
+    <path d="M30 42 Q18 47 14 53"/>
+    <path d="M42 24 Q54 17 63 23"/>
+    <path d="M43 30 Q58 27 65 33"/>
+    <path d="M43 36 Q58 38 63 44"/>
+    <path d="M42 42 Q54 47 58 53"/>
+  </g>
+  <circle cx="10" cy="54" r="6" fill="#E8B33B" stroke="#3B2A24" stroke-width="2.5"/>
+  <ellipse cx="36" cy="34" rx="14" ry="15" fill="#C96A43" stroke="#3B2A24" stroke-width="2.5"/>
+  <circle cx="36" cy="19" r="9.5" fill="#D97A4E" stroke="#3B2A24" stroke-width="2.5"/>
+  <circle cx="32" cy="18" r="2.8" fill="#3B2A24"/>
+  <circle cx="40" cy="18" r="2.8" fill="#3B2A24"/>
+  <circle cx="31" cy="17" r="0.9" fill="#FFF6EA"/>
+  <circle cx="39" cy="17" r="0.9" fill="#FFF6EA"/>
+  <path d="M15 51 C 22 50, 25 37, 30 28" fill="none" stroke="#3B2A24" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M15 51 C 22 50, 25 37, 30 28" fill="none" stroke="#E8B33B" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
