@@ -96,6 +96,7 @@ Useful scripts:
 | `pnpm test` | Vitest unit tests |
 | `pnpm test:e2e` | Playwright (run `pnpm exec playwright install` first) |
 | `pnpm check` | Typecheck, lint, unit tests and production build |
+| `pnpm pages:build` | Build the static GitHub Pages demo into `.pages-build/out` |
 | `pnpm seed` | Seed Supabase content from the demo catalogue |
 
 ---
@@ -294,6 +295,22 @@ tests at it instead: `PLAYWRIGHT_BASE_URL=http://localhost:3001 pnpm test:e2e`.
    revalidate); admin and cart routes are dynamic.
 5. Optional: add your custom domain in Vercel and update the Shopify/Supabase
    settings above.
+
+### Static GitHub Pages demo
+
+GitHub Pages serves static files only, so it cannot run auth, API routes,
+cookies, server actions or the admin dashboard. The `pages` workflow exports a
+read-only public demo instead:
+
+- `pnpm pages:build` copies the public site into `.pages-build/`, removes the
+  server-only routes, replaces the cart with a notice, and runs `next export`
+  under the repository base path.
+- The workflow sets `NEXT_PUBLIC_SITE_URL` to
+  `https://<owner>.github.io/<repo>` and deploys `.pages-build/out` with
+  `actions/deploy-pages`.
+- Browsing, portfolio, blog, gallery and product pages work. Cart, checkout,
+  commission forms, newsletter, contact and admin do not. Use the Vercel
+  deployment for the real app.
 
 ---
 
