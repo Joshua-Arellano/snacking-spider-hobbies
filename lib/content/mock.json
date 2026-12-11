@@ -1,0 +1,741 @@
+{
+  "settings": {
+    "id": 1,
+    "title": "Snacking Spider Hobbies",
+    "tagline": "Soft, strange and made by hand.",
+    "donation_note": "Every tip goes straight into yarn, stuffing and shipping supplies.",
+    "contact_email": "hello@snackingspider.com",
+    "socials": {
+      "instagram": "https://instagram.com/snackingspider",
+      "tiktok": "https://tiktok.com/@snackingspider"
+    }
+  },
+  "gallery": [
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "title": "Mushroom gatherer",
+      "image_url": "/demo/mushroom.jpg",
+      "description": "A tiny forager with a basket of felt mushrooms. Commissioned as a birthday gift.",
+      "tags": [
+        "Amigurumi",
+        "Autumn"
+      ],
+      "sort_order": 1,
+      "published": true,
+      "created_at": "2026-09-02T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "title": "Pumpkin patch",
+      "image_url": "/demo/pumpkins.jpg",
+      "description": "Six pumpkins in every orange I own.",
+      "tags": [
+        "Amigurumi",
+        "Autumn"
+      ],
+      "sort_order": 2,
+      "published": true,
+      "created_at": "2026-08-21T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "title": "Waffle blanket, cream",
+      "image_url": "/demo/blanket.jpg",
+      "description": "A lap blanket in cotton, made to survive the washing machine.",
+      "tags": [
+        "Home",
+        "Blankets"
+      ],
+      "sort_order": 3,
+      "published": true,
+      "created_at": "2026-08-10T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "title": "Granny square tote",
+      "image_url": "/demo/tote.jpg",
+      "description": "Scrap yarn tote with a reinforced base.",
+      "tags": [
+        "Wearables",
+        "Bags"
+      ],
+      "sort_order": 4,
+      "published": true,
+      "created_at": "2026-07-28T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "title": "Market day cardi",
+      "image_url": "/demo/cardigan.jpg",
+      "description": "Oversized cardigan in a soft mustard blend.",
+      "tags": [
+        "Wearables"
+      ],
+      "sort_order": 5,
+      "published": true,
+      "created_at": "2026-07-11T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "title": "Studio shelf",
+      "image_url": "/demo/yarn.jpg",
+      "description": "Where the yarn lives. Organised for about four minutes.",
+      "tags": [
+        "Studio"
+      ],
+      "sort_order": 6,
+      "published": true,
+      "created_at": "2026-06-30T10:00:00Z"
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "00000000-0000-4000-8000-000000000101",
+      "slug": "the-mushroom-gatherer",
+      "title": "The mushroom gatherer",
+      "summary": "A custom amigurumi forager with a removable basket, made in three weeks.",
+      "body": "## The brief\n\nA birthday gift for someone who collects mushrooms and miniature things. The only hard requirement: the basket had to come off.\n\n## The build\n\nWe settled on a 20cm doll with a pressed-felt hat and a wire-free basket so it could be played with. I sent photos after the head, the body and the final assembly.\n\n## What I learned\n\nSmall accessories take almost as long as the main piece. The basket alone was two evenings of prototyping.",
+      "cover_image": "/demo/mushroom.jpg",
+      "tags": [
+        "Amigurumi",
+        "Gift"
+      ],
+      "published": true,
+      "created_at": "2026-09-04T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000102",
+      "slug": "waffle-blanket-in-cream",
+      "title": "Waffle blanket in cream",
+      "summary": "A machine-washable lap blanket built for a house with two dogs.",
+      "body": "## The brief\n\nA blanket that could go in the wash every week without shrinking or pilling. Colour palette: cream, oatmeal and one stripe of rust.\n\n## The build\n\nCotton-acrylic blend, waffle stitch, 120cm square. The stitch eats yarn, so the final piece used fourteen balls.\n\n## The result\n\nIt has survived six months of dogs and one accidental hot wash.",
+      "cover_image": "/demo/blanket-bed.jpg",
+      "tags": [
+        "Home",
+        "Blankets"
+      ],
+      "published": true,
+      "created_at": "2026-08-12T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000103",
+      "slug": "market-tote-prototype",
+      "title": "Market tote prototype",
+      "summary": "Turning a pile of leftovers into a bag that can carry a week of vegetables.",
+      "body": "## The brief\n\nNo brief. I wanted to use up the scrap basket and test a reinforced base.\n\n## The build\n\nGranny squares for the body, a double-thickness base, and cotton handles stitched through the lining. The first version sagged. The second one did not.\n\n## The result\n\nIt now carries potatoes. The pattern is not written up yet.",
+      "cover_image": "/demo/tote-handbag.jpg",
+      "tags": [
+        "Wearables",
+        "Bags",
+        "Scrap yarn"
+      ],
+      "published": true,
+      "created_at": "2026-07-30T10:00:00Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "00000000-0000-4000-8000-000000000201",
+      "slug": "what-i-learned-making-fifty-pumpkins",
+      "title": "What I learned making fifty pumpkins",
+      "body": "Fifty pumpkins sounded like a good idea in August. Here is the short version: batch the stems, buy more orange than you think, and never promise a pumpkin a day.\n\n## Batch everything\n\nThe first ten took an evening each. The last twenty took four minutes. Same pattern, different rhythm.\n\n## The honest bit\n\nBy pumpkin thirty I never wanted to see one again. That is normal. Take the break.",
+      "cover_image": "/demo/pumpkins.jpg",
+      "published": true,
+      "published_at": "2026-09-06T10:00:00Z",
+      "created_at": "2026-09-06T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000202",
+      "slug": "a-workshop-that-fits-in-a-corner",
+      "title": "A workshop that fits in a corner",
+      "body": "You do not need a room. You need a chair, a lamp, and a way to stop the cat from sitting on the project.\n\n## The corner\n\nOne shelf for yarn, one basket for the current project, one box for everything else. If it does not fit, it is not in rotation.\n\n## The lamp\n\nBuy the lamp. Your eyes will thank you.",
+      "cover_image": "/demo/yarn-studio.jpg",
+      "published": true,
+      "published_at": "2026-08-18T10:00:00Z",
+      "created_at": "2026-08-18T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000203",
+      "slug": "how-commissions-actually-work",
+      "title": "How commissions actually work",
+      "body": "People often apologise for their ideas. Please stop. A rough idea and a colour is enough to start.\n\n## The conversation\n\nYou send the form. I ask two or three questions. Then I send a quote with a timeline.\n\n## The deposit\n\nA deposit holds your place in the queue. The rest is due before shipping.\n\n## The photos\n\nYou get progress photos at the awkward stages. Yes, the head looks strange before the face goes on.",
+      "cover_image": "/demo/bunny.jpg",
+      "published": true,
+      "published_at": "2026-07-22T10:00:00Z",
+      "created_at": "2026-07-22T10:00:00Z"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "00000000-0000-4000-8000-000000000301",
+      "author": "Mara",
+      "quote": "The mushroom gatherer made my sister cry. Worth every penny, and the progress photos were half the fun.",
+      "avatar_url": null,
+      "published": true,
+      "created_at": "2026-09-05T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000302",
+      "author": "Jonah",
+      "quote": "I asked for a blanket that could survive two dogs. Six months later it still looks new.",
+      "avatar_url": null,
+      "published": true,
+      "created_at": "2026-08-14T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000303",
+      "author": "Priya",
+      "quote": "Clear quotes, honest timelines, and a tiny spider keyring that lives on my keys. Lovely to work with.",
+      "avatar_url": null,
+      "published": true,
+      "created_at": "2026-07-19T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000304",
+      "author": "Alex",
+      "quote": "The cardigan fits like it was made for me, because it was. The whole process felt easy.",
+      "avatar_url": null,
+      "published": true,
+      "created_at": "2026-06-28T10:00:00Z"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "00000000-0000-4000-8000-000000000401",
+      "question": "How long does a commission take?",
+      "answer": "Small pieces take one to two weeks. Dolls and wearables are usually two to three weeks. Blankets and large projects are six to eight weeks. Your quote confirms the timeline.",
+      "sort_order": 1
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000402",
+      "question": "Do you ship outside the United States?",
+      "answer": "Not yet. Shipping is US-only for now. Join the newsletter and you will hear when that changes.",
+      "sort_order": 2
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000403",
+      "question": "Can I send my own yarn?",
+      "answer": "Yes, for most projects. Message me first so we can check the weight and fibre suits the pattern.",
+      "sort_order": 3
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000404",
+      "question": "Are the pieces safe for children?",
+      "answer": "Pieces made for children use safety eyes or embroidered faces and no small loose parts. Tell me who it is for and I will build accordingly. They are not indestructible.",
+      "sort_order": 4
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000405",
+      "question": "What if my order arrives damaged?",
+      "answer": "Email me within seven days with a photo. I will repair or replace it.",
+      "sort_order": 5
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000406",
+      "question": "Can I return a commission?",
+      "answer": "Custom pieces cannot be returned because they were made for you. You see progress photos throughout, and I fix any mistakes on my end.",
+      "sort_order": 6
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "handle": "pumpkin-spice-amigurumi",
+      "title": "Pumpkin spice amigurumi",
+      "description": "A palm-sized pumpkin with a soft ribbed shell and a little curl of vine.",
+      "descriptionHtml": "<p>Cotton yarn, stuffed firmly, about 12cm across.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Autumn",
+        "made-to-order"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/demo/pumpkin.jpg",
+        "altText": "Handmade crochet pumpkins"
+      },
+      "images": [
+        {
+          "url": "/demo/pumpkin.jpg",
+          "altText": "Handmade crochet pumpkins"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/1",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "38.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "38.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "38.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-09-01T10:00:00Z"
+    },
+    {
+      "id": "prod-2",
+      "handle": "mushroom-forest-set",
+      "title": "Mushroom forest set",
+      "description": "Three mushrooms in three sizes, each with a different spotted cap.",
+      "descriptionHtml": "<p>A small set for a shelf or a very lucky child.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Woodland",
+        "Gift"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/demo/mushroom.jpg",
+        "altText": "Crochet amigurumi figures"
+      },
+      "images": [
+        {
+          "url": "/demo/mushroom.jpg",
+          "altText": "Crochet amigurumi figures"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/2",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "54.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "54.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "54.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-08-30T10:00:00Z"
+    },
+    {
+      "id": "prod-3",
+      "handle": "market-day-cardigan",
+      "title": "Market day cardigan",
+      "description": "An oversized mustard cardigan with deep pockets and a soft drape.",
+      "descriptionHtml": "<p>Sizes S to XXL. Made to order in about three weeks.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Wearables",
+      "tags": [
+        "made-to-order",
+        "Autumn"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/demo/cardigan.jpg",
+        "altText": "Crochet cardigan"
+      },
+      "images": [
+        {
+          "url": "/demo/cardigan.jpg",
+          "altText": "Crochet cardigan"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/3",
+          "title": "Small",
+          "availableForSale": true,
+          "price": {
+            "amount": "128.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small"
+            }
+          ]
+        },
+        {
+          "id": "gid://demo/ProductVariant/4",
+          "title": "Medium",
+          "availableForSale": true,
+          "price": {
+            "amount": "128.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Medium"
+            }
+          ]
+        },
+        {
+          "id": "gid://demo/ProductVariant/5",
+          "title": "Large",
+          "availableForSale": true,
+          "price": {
+            "amount": "136.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Large"
+            }
+          ]
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "128.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "136.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-08-25T10:00:00Z"
+    },
+    {
+      "id": "prod-4",
+      "handle": "waffle-lap-blanket",
+      "title": "Waffle lap blanket",
+      "description": "A machine-washable lap blanket in cream and oatmeal, with one rust stripe.",
+      "descriptionHtml": "<p>Cotton-acrylic blend, 120cm square.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Home",
+      "tags": [
+        "Blankets",
+        "made-to-order"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/demo/blanket.jpg",
+        "altText": "Crochet blanket"
+      },
+      "images": [
+        {
+          "url": "/demo/blanket.jpg",
+          "altText": "Crochet blanket"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/6",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "165.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "165.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "165.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-08-20T10:00:00Z"
+    },
+    {
+      "id": "prod-5",
+      "handle": "granny-square-tote",
+      "title": "Granny square tote",
+      "description": "A scrap-yarn tote with a reinforced base that can carry a week of vegetables.",
+      "descriptionHtml": "<p>Each bag is different because the scraps are different.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Wearables",
+      "tags": [
+        "Bags",
+        "Scrap yarn"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/demo/tote.jpg",
+        "altText": "Crochet tote bag"
+      },
+      "images": [
+        {
+          "url": "/demo/tote.jpg",
+          "altText": "Crochet tote bag"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/7",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "72.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "72.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "72.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-08-15T10:00:00Z"
+    },
+    {
+      "id": "prod-6",
+      "handle": "tiny-spider-keyring",
+      "title": "Tiny spider keyring",
+      "description": "A palm-sized spider with a brass ring. Legs reinforced so they survive pockets.",
+      "descriptionHtml": "<p>About 6cm across. Choose ink or terracotta.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Gift",
+        "made-to-order"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/demo/trinkets.jpg",
+        "altText": "Small crochet accessories"
+      },
+      "images": [
+        {
+          "url": "/demo/trinkets.jpg",
+          "altText": "Small crochet accessories"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/8",
+          "title": "Ink",
+          "availableForSale": true,
+          "price": {
+            "amount": "16.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": [
+            {
+              "name": "Colour",
+              "value": "Ink"
+            }
+          ]
+        },
+        {
+          "id": "gid://demo/ProductVariant/9",
+          "title": "Terracotta",
+          "availableForSale": true,
+          "price": {
+            "amount": "16.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": [
+            {
+              "name": "Colour",
+              "value": "Terracotta"
+            }
+          ]
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "16.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "16.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-08-05T10:00:00Z"
+    },
+    {
+      "id": "prod-7",
+      "handle": "sunburst-granny-square-pattern",
+      "title": "Sunburst granny square pattern",
+      "description": "A printable PDF pattern for the sunburst square, with stitch charts.",
+      "descriptionHtml": "<p>Instant download. Written in US crochet terms.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Patterns",
+      "tags": [
+        "Digital",
+        "Beginner"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/demo/pattern.jpg",
+        "altText": "Crochet pattern"
+      },
+      "images": [
+        {
+          "url": "/demo/pattern.jpg",
+          "altText": "Crochet pattern"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/10",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "6.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "6.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "6.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-07-25T10:00:00Z"
+    },
+    {
+      "id": "prod-8",
+      "handle": "crochet-plant-hanger",
+      "title": "Crochet plant hanger",
+      "description": "A soft plant hanger for a 12cm pot, with a brass ring and adjustable length.",
+      "descriptionHtml": "<p>Works indoors. Bring the plant in during frost.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Home",
+      "tags": [
+        "Home",
+        "Gift"
+      ],
+      "availableForSale": false,
+      "featuredImage": {
+        "url": "/demo/plant-hanger.jpg",
+        "altText": "Crochet home decor"
+      },
+      "images": [
+        {
+          "url": "/demo/plant-hanger.jpg",
+          "altText": "Crochet home decor"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/11",
+          "title": "Default Title",
+          "availableForSale": false,
+          "price": {
+            "amount": "28.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "28.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "28.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-07-10T10:00:00Z"
+    },
+    {
+      "id": "prod-donation",
+      "handle": "donation",
+      "title": "Yarn fund tip",
+      "description": "A small contribution to yarn, stuffing and shipping supplies.",
+      "descriptionHtml": "<p>A small contribution to yarn, stuffing and shipping supplies. Nothing ships.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Donation",
+      "tags": [
+        "donation"
+      ],
+      "availableForSale": true,
+      "featuredImage": null,
+      "images": [],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/101",
+          "title": "$3",
+          "availableForSale": true,
+          "price": {
+            "amount": "3.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        },
+        {
+          "id": "gid://demo/ProductVariant/102",
+          "title": "$5",
+          "availableForSale": true,
+          "price": {
+            "amount": "5.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        },
+        {
+          "id": "gid://demo/ProductVariant/103",
+          "title": "$10",
+          "availableForSale": true,
+          "price": {
+            "amount": "10.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        },
+        {
+          "id": "gid://demo/ProductVariant/104",
+          "title": "$25",
+          "availableForSale": true,
+          "price": {
+            "amount": "25.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "3.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "25.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-07-01T10:00:00Z"
+    }
+  ]
+}
