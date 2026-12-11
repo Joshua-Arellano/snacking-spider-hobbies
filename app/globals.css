@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #3b2a24;
+  --color-terracotta: #a64c26;
+  --color-terracotta-deep: #8f3f1f;
+  --color-mustard: #e8b33b;
+  --color-mustard-dark: #c9922b;
+  --color-ochre: #7a5c18;
+  --color-cream: #f7e9d7;
+  --color-cream-light: #fdf6ec;
+  --color-blush: #e89a73;
+  --color-warmgray: #6b5147;
+
+  --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+
+  --radius-card: 1.25rem;
+  --radius-pill: 999px;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-cream text-ink font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif text-ink;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-terracotta;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .prose-warm {
+    @apply text-ink/90 leading-relaxed;
+  }
+  .prose-warm h1 {
+    @apply mt-0 mb-4 text-4xl;
+  }
+  .prose-warm h2 {
+    @apply mt-8 mb-3 text-2xl;
+  }
+  .prose-warm h3 {
+    @apply mt-6 mb-2 text-xl;
+  }
+  .prose-warm p {
+    @apply my-4;
+  }
+  .prose-warm ul {
+    @apply my-4 list-disc space-y-2 pl-6;
+  }
+  .prose-warm a {
+    @apply text-terracotta underline underline-offset-2 hover:text-terracotta-deep;
+  }
+}
+
+@keyframes ss-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: ss-fade-in 0.2s ease-out both;
+}
