@@ -6,6 +6,9 @@ shop, commissions with live chat, donations, and a custom admin dashboard.
 Built with **Next.js (App Router) + TypeScript + Tailwind CSS**, **Shopify** for
 commerce, and **Supabase** for content, commissions and chat.
 
+**Static demo:** <https://joshua-arellano.github.io/snacking-spider-hobbies/>
+(public pages only; cart, forms and admin need the Node app).
+
 > **It runs with zero configuration.** With no environment variables the site
 > boots in **demo mode**: Shopify returns sample products, Supabase returns
 > sample content, and forms return a friendly "not connected" message. Add your
