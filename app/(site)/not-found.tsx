@@ -4,9 +4,9 @@ import { Container } from "@/components/ui/container";
 export default function NotFound() {
   return (
     <Container className="flex min-h-[60vh] max-w-xl flex-col items-center justify-center py-20 text-center">
-      <p className="font-serif text-6xl text-terracotta">404</p>
+      <p className="font-serif text-6xl text-rose">404</p>
       <h1 className="mt-4 text-3xl">This page wandered off</h1>
-      <p className="mt-3 text-warmgray">
+      <p className="mt-3 text-mauve">
         Like a loose strand of yarn, it&apos;s gone somewhere else. Let&apos;s
         get you back on track.
       </p>

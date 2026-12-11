@@ -18,7 +18,7 @@ export default async function GalleryPage() {
     <Container className="py-12 sm:py-16">
       <header className="max-w-2xl">
         <h1 className="text-4xl">Gallery</h1>
-        <p className="mt-3 text-lg text-warmgray">
+        <p className="mt-3 text-lg text-mauve">
           Every piece I finish ends up here. Filter by tag, then open any image
           for a closer look.
         </p>

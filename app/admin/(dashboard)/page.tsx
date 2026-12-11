@@ -61,7 +61,7 @@ export default async function AdminDashboardPage() {
     <div className="space-y-8">
       <header>
         <h1 className="text-3xl">Dashboard</h1>
-        <p className="mt-1 text-warmgray">
+        <p className="mt-1 text-mauve">
           A snapshot of orders, commissions and messages.
         </p>
       </header>
@@ -92,7 +92,7 @@ export default async function AdminDashboardPage() {
         <Card className="p-5">
           <div className="flex items-center justify-between">
             <h2 className="font-serif text-xl">Recent orders</h2>
-            <Link href="/admin/orders" className="text-sm text-terracotta">
+            <Link href="/admin/orders" className="text-sm text-rose">
               All orders
             </Link>
           </div>
@@ -114,9 +114,9 @@ export default async function AdminDashboardPage() {
               Could not load orders. Check your Shopify Admin token.
             </Alert>
           ) : orders.length === 0 ? (
-            <p className="mt-4 text-sm text-warmgray">No orders yet.</p>
+            <p className="mt-4 text-sm text-mauve">No orders yet.</p>
           ) : (
-            <ul className="mt-4 divide-y divide-ink/10">
+            <ul className="mt-4 divide-y divide-rose/15">
               {orders.map((order) => (
                 <li
                   key={order.id}
@@ -124,7 +124,7 @@ export default async function AdminDashboardPage() {
                 >
                   <div>
                     <p className="font-medium">{order.name}</p>
-                    <p className="text-warmgray">
+                    <p className="text-mauve">
                       {order.customer?.displayName ?? "Guest"} ·{" "}
                       {order.displayFulfillmentStatus ?? "Unfulfilled"}
                     </p>
@@ -144,14 +144,14 @@ export default async function AdminDashboardPage() {
         <Card className="p-5">
           <div className="flex items-center justify-between">
             <h2 className="font-serif text-xl">New commissions</h2>
-            <Link href="/admin/commissions" className="text-sm text-terracotta">
+            <Link href="/admin/commissions" className="text-sm text-rose">
               Inbox
             </Link>
           </div>
           {recentCommissions.length === 0 ? (
-            <p className="mt-4 text-sm text-warmgray">No commissions yet.</p>
+            <p className="mt-4 text-sm text-mauve">No commissions yet.</p>
           ) : (
-            <ul className="mt-4 divide-y divide-ink/10">
+            <ul className="mt-4 divide-y divide-rose/15">
               {recentCommissions.map((commission) => (
                 <li key={commission.id} className="py-2 text-sm">
                   <Link
@@ -160,7 +160,7 @@ export default async function AdminDashboardPage() {
                   >
                     <span>
                       <span className="font-medium">{commission.name}</span>
-                      <span className="block text-warmgray">
+                      <span className="block text-mauve">
                         {commission.item_type}
                       </span>
                     </span>
@@ -178,11 +178,11 @@ export default async function AdminDashboardPage() {
       <Card className="p-5">
         <h2 className="font-serif text-xl">Low stock hints</h2>
         {!isShopifyAdminConfigured ? (
-          <p className="mt-3 text-sm text-warmgray">
+          <p className="mt-3 text-sm text-mauve">
             Connect the Shopify Admin API to see inventory hints.
           </p>
         ) : lowStockItems.length === 0 ? (
-          <p className="mt-3 text-sm text-warmgray">
+          <p className="mt-3 text-sm text-mauve">
             Everything looks well stocked.
           </p>
         ) : (
@@ -194,7 +194,7 @@ export default async function AdminDashboardPage() {
                   href={shopifyAdminUrl(`products/${product.id.split("/").pop()}`)}
                   target="_blank"
                   rel="noreferrer"
-                  className="text-terracotta underline"
+                  className="text-rose underline"
                 >
                   Restock
                 </a>
@@ -225,8 +225,8 @@ function Stat({
 }) {
   return (
     <Link href={href}>
-      <Card className="p-5 transition-colors hover:border-terracotta/40">
-        <p className="text-sm text-warmgray">{label}</p>
+      <Card className="p-5 transition-colors hover:border-rose/40">
+        <p className="text-sm text-mauve">{label}</p>
         <p className="mt-1 font-serif text-3xl">{value}</p>
       </Card>
     </Link>

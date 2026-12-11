@@ -62,8 +62,8 @@ export function DonationTiers({
               key={variant.id}
               className={
                 variant.id === selected
-                  ? "cursor-pointer rounded-card border-2 border-terracotta bg-terracotta/10 px-5 py-3 text-center has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ink has-[:focus-visible]:ring-offset-2"
-                  : "cursor-pointer rounded-card border border-ink/60 bg-cream-light px-5 py-3 text-center hover:border-terracotta/50 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ink has-[:focus-visible]:ring-offset-2"
+                  ? "cursor-pointer rounded-card border-2 border-rose bg-rose/10 px-5 py-3 text-center has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ink has-[:focus-visible]:ring-offset-2"
+                  : "cursor-pointer rounded-card border border-ink/60 bg-shell px-5 py-3 text-center hover:border-rose/50 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ink has-[:focus-visible]:ring-offset-2"
               }
             >
               <input
@@ -80,7 +80,7 @@ export function DonationTiers({
               <span className="block font-serif text-xl">
                 {formatMoney(variant.amount, currency)}
               </span>
-              <span className="block text-xs text-warmgray">{variant.title}</span>
+              <span className="block text-xs text-mauve">{variant.title}</span>
             </label>
           ))}
         </div>
@@ -91,7 +91,7 @@ export function DonationTiers({
           type="button"
           onClick={add}
           disabled={status.kind === "busy"}
-          className="rounded-pill bg-mustard px-6 py-2.5 text-sm font-semibold text-ink disabled:opacity-60"
+          className="rounded-pill bg-petal px-6 py-2.5 text-sm font-semibold text-ink disabled:opacity-60"
         >
           {status.kind === "busy" ? "Adding…" : "Add to cart"}
         </button>

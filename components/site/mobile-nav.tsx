@@ -37,7 +37,7 @@ export function MobileNav({ links }: { links: LinkItem[] }) {
         aria-expanded={open}
         aria-controls="mobile-menu"
         onClick={() => setOpen((value) => !value)}
-        className="rounded-pill px-3 py-1.5 text-sm font-medium hover:bg-ink/5"
+        className="rounded-pill px-3 py-1.5 text-sm font-medium hover:bg-petal/40"
       >
         Menu
       </button>
@@ -45,21 +45,21 @@ export function MobileNav({ links }: { links: LinkItem[] }) {
       {open ? (
         <div
           id="mobile-menu"
-          className="absolute right-0 z-50 mt-2 w-52 rounded-card border border-ink/10 bg-cream-light p-2 shadow-lg"
+          className="absolute right-0 z-50 mt-2 w-52 rounded-card border border-rose/15 bg-shell p-2 shadow-lg"
         >
           {links.map((link) => (
             <NavLink
               key={link.href}
               href={link.href}
               onClick={() => setOpen(false)}
-              className="block rounded-lg px-3 py-2 text-sm hover:bg-ink/5"
-              activeClassName="bg-ink/5 text-ink"
+              className="block rounded-lg px-3 py-2 text-sm hover:bg-petal/40"
+              activeClassName="bg-petal/50 text-rose-deep"
             >
               {link.label}
             </NavLink>
           ))}
-          <div className="mt-1 border-t border-ink/10 pt-1">
-            <CartLink className="block rounded-lg px-3 py-2 text-sm hover:bg-ink/5" />
+          <div className="mt-1 border-t border-rose/15 pt-1">
+            <CartLink className="block rounded-lg px-3 py-2 text-sm hover:bg-petal/40" />
           </div>
         </div>
       ) : null}

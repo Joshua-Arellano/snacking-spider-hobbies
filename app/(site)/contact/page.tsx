@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
   title: "Contact",
   description:
-    "Get in touch about commissions, wholesale, patterns or anything else.",
+    "Get in touch about commissions, wholesale or anything else.",
 };
 
 export default async function ContactPage() {
@@ -17,18 +17,18 @@ export default async function ContactPage() {
     <Container className="max-w-2xl py-12 sm:py-16">
       <header>
         <h1 className="text-4xl">Contact</h1>
-        <p className="mt-3 text-lg text-warmgray">
-          Questions about a commission, an order or a pattern? Send me a note
+        <p className="mt-3 text-lg text-mauve">
+          Questions about a commission or an order? Send me a note
           and I&apos;ll reply as soon as I can — usually within a couple of
           days.
         </p>
       </header>
 
-      <p className="mt-6 text-warmgray">
+      <p className="mt-6 text-mauve">
         Prefer email?{" "}
         <a
           href={`mailto:${settings.contact_email}`}
-          className="text-terracotta underline underline-offset-2"
+          className="text-rose underline underline-offset-2"
         >
           {settings.contact_email}
         </a>

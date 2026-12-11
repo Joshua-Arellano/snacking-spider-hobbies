@@ -34,11 +34,9 @@ await replace("app/sitemap.ts", "export const revalidate = 3600;\n", "");
 
 // next/image does not add basePath to local sources in a static export.
 const assetPrefixes = [
-  "/demo/",
+  "/products/",
+  "/brand/",
   "/placeholders/",
-  "/logo.svg",
-  "/logo-512.png",
-  "/icon.svg",
 ];
 
 async function prefixAssets(dir) {
@@ -49,6 +47,9 @@ async function prefixAssets(dir) {
       continue;
     }
     if (!/\.(ts|tsx|json)$/.test(entry.name)) continue;
+    // Metadata in the root layout uses absoluteUrl, which already includes
+    // the Pages base path; prefixing those arguments would double it.
+    if (file.endsWith("app/layout.tsx")) continue;
 
     let source = await readFile(file, "utf8");
     let changed = false;

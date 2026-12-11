@@ -65,8 +65,8 @@ export default async function AdminCommissionDetailPage({
 
   return (
     <div className="space-y-6">
-      <nav className="text-sm text-warmgray">
-        <Link href="/admin/commissions" className="hover:text-terracotta">
+      <nav className="text-sm text-mauve">
+        <Link href="/admin/commissions" className="hover:text-rose">
           ← Back to inbox
         </Link>
       </nav>
@@ -74,7 +74,7 @@ export default async function AdminCommissionDetailPage({
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-3xl">{commission.name}</h1>
-          <p className="mt-1 text-sm text-warmgray">
+          <p className="mt-1 text-sm text-mauve">
             Submitted {formatDate(commission.created_at)}
           </p>
         </div>
@@ -102,21 +102,21 @@ export default async function AdminCommissionDetailPage({
                 .filter((detail) => detail.value)
                 .map((detail) => (
                   <div key={detail.label} className="flex gap-4">
-                    <dt className="w-24 shrink-0 text-warmgray">
+                    <dt className="w-24 shrink-0 text-mauve">
                       {detail.label}
                     </dt>
                     <dd>{detail.value}</dd>
                   </div>
                 ))}
             </dl>
-            <div className="mt-4 border-t border-ink/10 pt-4 text-sm">
-              <p className="mb-1 text-warmgray">Notes</p>
+            <div className="mt-4 border-t border-rose/15 pt-4 text-sm">
+              <p className="mb-1 text-mauve">Notes</p>
               <p className="whitespace-pre-line">{commission.description}</p>
             </div>
 
             {signedFiles.length > 0 ? (
-              <div className="mt-4 border-t border-ink/10 pt-4">
-                <p className="mb-2 text-sm text-warmgray">References</p>
+              <div className="mt-4 border-t border-rose/15 pt-4">
+                <p className="mb-2 text-sm text-mauve">References</p>
                 <ul className="flex flex-wrap gap-2">
                   {signedFiles.map((file) => (
                     <li key={file.id}>
@@ -125,12 +125,12 @@ export default async function AdminCommissionDetailPage({
                           href={file.url}
                           target="_blank"
                           rel="noreferrer"
-                          className="rounded-pill border border-ink/20 px-3 py-1 text-sm hover:bg-ink/5"
+                          className="rounded-pill border border-rose/25 px-3 py-1 text-sm hover:bg-rose/5"
                         >
                           {file.filename}
                         </a>
                       ) : (
-                        <span className="text-sm text-warmgray">
+                        <span className="text-sm text-mauve">
                           {file.filename}
                         </span>
                       )}

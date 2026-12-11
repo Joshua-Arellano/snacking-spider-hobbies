@@ -41,14 +41,14 @@ export function LoginForm({ configured }: { configured: boolean }) {
           required
           maxLength={254}
           autoComplete="email"
-          className="w-full rounded-xl border border-ink/60 bg-cream px-3 py-2 text-sm focus:border-terracotta focus:outline-none focus:ring-2 focus:ring-terracotta/30"
+          className="w-full rounded-xl border border-ink/60 bg-ivory px-3 py-2 text-sm focus:border-rose focus:outline-none focus:ring-2 focus:ring-rose/30"
         />
       </div>
 
       <button
         type="submit"
         disabled={pending}
-        className="rounded-pill bg-terracotta px-5 py-2.5 text-sm font-semibold text-cream disabled:opacity-60"
+        className="rounded-pill bg-rose px-5 py-2.5 text-sm font-semibold text-ivory disabled:opacity-60"
       >
         {pending ? "Sending…" : "Send magic link"}
       </button>

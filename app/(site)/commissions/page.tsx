@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/commissions" },
   title: "Commissions",
   description:
-    "Commission a custom crochet piece — amigurumi, wearables, home decor and patterns, made just for you.",
+    "Commission a custom plushie or amigurumi — a character, a colour palette, a half-formed idea.",
 };
 
 const processSteps = [
@@ -36,7 +36,7 @@ export default function CommissionsPage() {
       <Container className="py-12 sm:py-16">
         <header className="max-w-2xl">
           <h1 className="text-4xl sm:text-5xl">Commissions</h1>
-          <p className="mt-4 text-lg text-warmgray">
+          <p className="mt-4 text-lg text-mauve">
             The best part of my job. Bring me a character, a colour palette or a
             half-formed idea and I&apos;ll crochet it into something soft and
             real.
@@ -47,26 +47,26 @@ export default function CommissionsPage() {
           <CommissionWizard />
 
           <aside className="space-y-6">
-            <div className="rounded-card border border-ink/10 bg-cream-light p-6">
+            <div className="rounded-card border border-rose/15 bg-shell p-6">
               <h2 className="font-serif text-xl">How it works</h2>
               <ol className="mt-4 space-y-4">
                 {processSteps.map((step, index) => (
                   <li key={step.title} className="flex gap-3">
-                    <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-mustard text-sm font-semibold text-ink">
+                    <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-petal text-sm font-semibold text-ink">
                       {index + 1}
                     </span>
                     <div>
                       <p className="font-medium">{step.title}</p>
-                      <p className="text-sm text-warmgray">{step.body}</p>
+                      <p className="text-sm text-mauve">{step.body}</p>
                     </div>
                   </li>
                 ))}
               </ol>
             </div>
 
-            <div className="rounded-card border border-ink/10 bg-cream-light p-6">
+            <div className="rounded-card border border-rose/15 bg-shell p-6">
               <h2 className="font-serif text-xl">Good to know</h2>
-              <ul className="mt-3 space-y-2 text-sm text-warmgray">
+              <ul className="mt-3 space-y-2 text-sm text-mauve">
                 <li>• Quotes are free and there&apos;s no obligation.</li>
                 <li>• A deposit secures your slot in the queue.</li>
                 <li>• I ship within the United States only, for now.</li>
@@ -80,7 +80,7 @@ export default function CommissionsPage() {
         </div>
       </Container>
 
-      <Section className="border-t border-ink/10 bg-cream-light">
+      <Section className="border-t border-rose/15 bg-shell">
         <Container>
           <SectionHeading
             eyebrow="Not sure yet?"

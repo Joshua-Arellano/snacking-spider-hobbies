@@ -90,10 +90,10 @@ export default async function ProductPage({ params }: Props) {
 
   return (
     <Container className="py-10 sm:py-14">
-      <nav aria-label="Breadcrumb" className="mb-6 text-sm text-warmgray">
+      <nav aria-label="Breadcrumb" className="mb-6 text-sm text-mauve">
         <ol className="flex gap-2">
           <li>
-            <Link href="/shop" className="hover:text-terracotta">
+            <Link href="/shop" className="hover:text-rose">
               Shop
             </Link>
           </li>
@@ -101,7 +101,7 @@ export default async function ProductPage({ params }: Props) {
           <li>
             <Link
               href={`/shop?category=${encodeURIComponent(product.productType)}`}
-              className="hover:text-terracotta"
+              className="hover:text-rose"
             >
               {product.productType}
             </Link>
@@ -115,10 +115,10 @@ export default async function ProductPage({ params }: Props) {
         <div>
           <div className="flex flex-wrap gap-2">
             {product.productType ? (
-              <Badge tone="mustard">{product.productType}</Badge>
+              <Badge tone="petal">{product.productType}</Badge>
             ) : null}
             {product.tags.includes("made-to-order") ? (
-              <Badge tone="terracotta">Made to order</Badge>
+              <Badge tone="rose">Made to order</Badge>
             ) : null}
             {!product.availableForSale ? (
               <Badge tone="muted">Sold out</Badge>
@@ -126,7 +126,7 @@ export default async function ProductPage({ params }: Props) {
           </div>
 
           <h1 className="mt-4 text-3xl sm:text-4xl">{product.title}</h1>
-          <p className="mt-3 text-warmgray">{product.description}</p>
+          <p className="mt-3 text-mauve">{product.description}</p>
 
           <div className="mt-8">
             <ProductBuyBox product={product} />

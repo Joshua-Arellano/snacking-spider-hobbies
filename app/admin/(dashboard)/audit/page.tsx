@@ -31,7 +31,7 @@ export default async function AdminAuditPage() {
     <div className="space-y-6">
       <header>
         <h1 className="text-3xl">Audit log</h1>
-        <p className="mt-1 text-warmgray">
+        <p className="mt-1 text-mauve">
           A record of admin changes, most recent first.
         </p>
       </header>
@@ -39,18 +39,18 @@ export default async function AdminAuditPage() {
       {entries.length === 0 ? (
         <EmptyState title="No activity yet" />
       ) : (
-        <Card className="divide-y divide-ink/10">
+        <Card className="divide-y divide-rose/15">
           {entries.map((entry) => (
             <div key={entry.id} className="px-5 py-3 text-sm">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="font-medium">
                   {entry.action} · {entry.entity}
                 </span>
-                <span className="text-warmgray">
+                <span className="text-mauve">
                   {formatDate(entry.created_at)}
                 </span>
               </div>
-              <p className="text-warmgray">
+              <p className="text-mauve">
                 {entry.actor}
                 {entry.entity_id ? ` · ${entry.entity_id}` : ""}
               </p>

@@ -36,12 +36,6 @@ export default function ReturnsPolicyPage() {
         I&apos;ll repair or replace it.
       </p>
 
-      <h2>Patterns</h2>
-      <p>
-        Digital patterns are non-refundable once downloaded. If you have trouble
-        with a pattern, email me and I&apos;ll help.
-      </p>
-
       <p>
         To start a return, use the{" "}
         <Link href="/contact">contact form</Link>.

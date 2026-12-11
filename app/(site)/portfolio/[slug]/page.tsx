@@ -46,24 +46,24 @@ export default async function PortfolioProjectPage({ params }: Props) {
 
   return (
     <Container className="max-w-3xl py-12 sm:py-16">
-      <nav aria-label="Breadcrumb" className="mb-6 text-sm text-warmgray">
-        <Link href="/portfolio" className="hover:text-terracotta">
+      <nav aria-label="Breadcrumb" className="mb-6 text-sm text-mauve">
+        <Link href="/portfolio" className="hover:text-rose">
           Portfolio
         </Link>
       </nav>
 
       <div className="flex flex-wrap gap-2">
         {project.tags.map((tag) => (
-          <Badge key={tag} tone="mustard">
+          <Badge key={tag} tone="petal">
             {tag}
           </Badge>
         ))}
       </div>
 
       <h1 className="mt-4 text-4xl sm:text-5xl">{project.title}</h1>
-      <p className="mt-4 text-xl text-warmgray">{project.summary}</p>
+      <p className="mt-4 text-xl text-mauve">{project.summary}</p>
 
-      <div className="relative mt-8 aspect-[4/3] overflow-hidden rounded-card border border-ink/10 bg-cream-light">
+      <div className="relative mt-8 aspect-[4/3] overflow-hidden rounded-card border border-rose/15 bg-shell">
         <Image
           src={project.cover_image ?? "/placeholders/photo.svg"}
           alt={project.title}
@@ -79,9 +79,9 @@ export default async function PortfolioProjectPage({ params }: Props) {
         dangerouslySetInnerHTML={{ __html: renderMarkdown(project.body) }}
       />
 
-      <div className="mt-12 rounded-card border border-ink/10 bg-cream-light p-6 text-center">
+      <div className="mt-12 rounded-card border border-rose/15 bg-shell p-6 text-center">
         <h2 className="text-2xl">Want something like this?</h2>
-        <p className="mt-2 text-warmgray">
+        <p className="mt-2 text-mauve">
           Tell me about your idea and I&apos;ll send a quote.
         </p>
         <ButtonLink href="/commissions" variant="accent" className="mt-5">

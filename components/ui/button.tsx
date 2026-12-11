@@ -6,9 +6,9 @@ type Variant = "primary" | "accent" | "outline";
 type Size = "sm" | "md" | "lg";
 
 const VARIANTS: Record<Variant, string> = {
-  primary: "bg-ink text-cream hover:bg-ink/90",
-  accent: "bg-mustard text-ink hover:bg-mustard-dark",
-  outline: "border border-ink/25 text-ink hover:bg-ink/5",
+  primary: "bg-rose text-ivory hover:bg-rose-deep",
+  accent: "bg-petal text-ink hover:bg-petal-deep",
+  outline: "border border-rose/35 text-ink hover:bg-petal/30",
 };
 
 const SIZES: Record<Size, string> = {

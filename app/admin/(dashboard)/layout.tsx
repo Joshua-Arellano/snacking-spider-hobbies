@@ -16,7 +16,7 @@ export default async function AdminLayout({
   const owner = await requireOwner();
 
   return (
-    <div className="min-h-screen bg-cream-light">
+    <div className="min-h-screen bg-shell">
       <AdminNav email={owner.email} />
       <main id="main" className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
         {children}

@@ -16,7 +16,7 @@ export default function PoliciesLayout({ children }: { children: ReactNode }) {
           <Link
             key={policy.href}
             href={policy.href}
-            className="rounded-pill bg-ink/5 px-4 py-1.5 text-sm text-warmgray hover:bg-ink/10 hover:text-ink"
+            className="rounded-pill bg-rose/5 px-4 py-1.5 text-sm text-mauve hover:bg-rose/10 hover:text-ink"
           >
             {policy.label}
           </Link>

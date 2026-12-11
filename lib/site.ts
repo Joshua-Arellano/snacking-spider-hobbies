@@ -6,11 +6,14 @@ export const site = {
   contactEmail: "hello@snackingspider.com",
 } as const;
 
-export const productCategories = [
+export const productCategories = ["Amigurumi"] as const;
+
+/** Shop filters match either the product type or a tag. */
+export const shopCategories = [
   "Amigurumi",
-  "Wearables",
-  "Home",
-  "Patterns",
+  "Sets",
+  "Made to order",
+  "Studio mascot",
 ] as const;
 
 export type ProductCategory = (typeof productCategories)[number];

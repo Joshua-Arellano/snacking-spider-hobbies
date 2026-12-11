@@ -149,7 +149,7 @@ export default async function AdminListingsPage({
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-3xl">Listings</h1>
-          <p className="mt-1 text-warmgray">
+          <p className="mt-1 text-mauve">
             Products are stored in Shopify. Edits here update your store.
           </p>
         </div>
@@ -157,7 +157,7 @@ export default async function AdminListingsPage({
           href={shopifyAdminUrl("products")}
           target="_blank"
           rel="noreferrer"
-          className="text-sm text-terracotta underline"
+          className="text-sm text-rose underline"
         >
           Open Shopify admin →
         </a>
@@ -194,7 +194,7 @@ export default async function AdminListingsPage({
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>
                   <p className="font-medium">{product.title}</p>
-                  <p className="text-sm text-warmgray">
+                  <p className="text-sm text-mauve">
                     {formatMoney(
                       product.priceRangeV2.minVariantPrice.amount,
                       product.priceRangeV2.minVariantPrice.currencyCode,
@@ -208,7 +208,7 @@ export default async function AdminListingsPage({
                   </Badge>
                   <Link
                     href={`/shop/${product.handle}`}
-                    className="text-sm text-terracotta underline"
+                    className="text-sm text-rose underline"
                   >
                     View
                   </Link>
@@ -216,7 +216,7 @@ export default async function AdminListingsPage({
               </div>
 
               <details className="mt-4">
-                <summary className="cursor-pointer text-sm text-terracotta">
+                <summary className="cursor-pointer text-sm text-rose">
                   Edit
                 </summary>
                 <div className="mt-4">
@@ -225,7 +225,7 @@ export default async function AdminListingsPage({
                     <input type="hidden" name="id" value={product.id} />
                     <ConfirmSubmit
                       message={`Delete "${product.title}" from Shopify? This cannot be undone.`}
-                      className="rounded-pill bg-[#9c3b32] px-4 py-2 text-sm font-semibold text-cream"
+                      className="rounded-pill bg-[#9c3b32] px-4 py-2 text-sm font-semibold text-ivory"
                     >
                       Delete listing
                     </ConfirmSubmit>

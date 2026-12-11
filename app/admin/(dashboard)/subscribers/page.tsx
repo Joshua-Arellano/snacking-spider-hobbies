@@ -35,13 +35,13 @@ export default async function AdminSubscribersPage() {
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-3xl">Subscribers</h1>
-          <p className="mt-1 text-warmgray">
+          <p className="mt-1 text-mauve">
             {subscribers.length} people on the newsletter list.
           </p>
         </div>
         <a
           href="/api/admin/subscribers/export"
-          className="rounded-pill bg-mustard px-4 py-2 text-sm font-semibold text-ink hover:bg-mustard-dark"
+          className="rounded-pill bg-petal px-4 py-2 text-sm font-semibold text-ink hover:bg-petal-deep"
         >
           Export CSV
         </a>
@@ -53,14 +53,14 @@ export default async function AdminSubscribersPage() {
           description="Sign-ups from the footer and home page will appear here."
         />
       ) : (
-        <Card className="divide-y divide-ink/10">
+        <Card className="divide-y divide-rose/15">
           {subscribers.map((subscriber) => (
             <div
               key={subscriber.id}
               className="flex items-center justify-between px-5 py-3 text-sm"
             >
               <span>{subscriber.email}</span>
-              <span className="text-warmgray">
+              <span className="text-mauve">
                 {formatDate(subscriber.created_at)}
               </span>
             </div>

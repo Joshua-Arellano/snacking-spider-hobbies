@@ -49,14 +49,14 @@ export function CartContents({ initialCart }: { initialCart: Cart }) {
 
   if (cart.lines.length === 0) {
     return (
-      <div className="rounded-card border border-dashed border-ink/20 bg-cream-light px-6 py-14 text-center">
+      <div className="rounded-card border border-dashed border-rose/25 bg-shell px-6 py-14 text-center">
         <p className="font-serif text-2xl">Your cart is empty</p>
-        <p className="mt-2 text-warmgray">
-          Ready-made pieces and patterns live in the shop.
+        <p className="mt-2 text-mauve">
+          Ready-made pieces live in the shop.
         </p>
         <Link
           href="/shop"
-          className="mt-6 inline-block rounded-pill bg-terracotta px-5 py-2.5 text-sm font-semibold text-cream"
+          className="mt-6 inline-block rounded-pill bg-rose px-5 py-2.5 text-sm font-semibold text-ivory"
         >
           Browse the shop
         </Link>
@@ -68,7 +68,7 @@ export function CartContents({ initialCart }: { initialCart: Cart }) {
 
   return (
     <div>
-      <p className="mb-6 text-warmgray">
+      <p className="mb-6 text-mauve">
         {cart.totalQuantity} {cart.totalQuantity === 1 ? "item" : "items"}
       </p>
 
@@ -77,9 +77,9 @@ export function CartContents({ initialCart }: { initialCart: Cart }) {
           {cart.lines.map((line) => (
             <li
               key={line.id}
-              className="flex gap-4 rounded-card border border-ink/10 bg-cream-light p-4"
+              className="flex gap-4 rounded-card border border-rose/15 bg-shell p-4"
             >
-              <div className="relative size-20 shrink-0 overflow-hidden rounded-lg bg-ink/5">
+              <div className="relative size-20 shrink-0 overflow-hidden rounded-lg bg-rose/5">
                 <Image
                   src={
                     line.merchandise.product.featuredImage?.url ??
@@ -97,12 +97,12 @@ export function CartContents({ initialCart }: { initialCart: Cart }) {
                   <div>
                     <Link
                       href={`/shop/${line.merchandise.product.handle}`}
-                      className="font-medium hover:text-terracotta-deep"
+                      className="font-medium hover:text-rose-deep"
                     >
                       {line.merchandise.product.title}
                     </Link>
                     {line.merchandise.title !== "Default Title" ? (
-                      <p className="text-sm text-warmgray">
+                      <p className="text-sm text-mauve">
                         {line.merchandise.title}
                       </p>
                     ) : null}
@@ -116,8 +116,8 @@ export function CartContents({ initialCart }: { initialCart: Cart }) {
                 </div>
 
                 <div className="mt-3 flex flex-wrap items-center gap-3 text-sm">
-                  <span className="text-warmgray">Quantity</span>
-                  <div className="flex items-center rounded-pill border border-ink/60 bg-cream">
+                  <span className="text-mauve">Quantity</span>
+                  <div className="flex items-center rounded-pill border border-ink/60 bg-ivory">
                     <button
                       type="button"
                       onClick={() =>
@@ -128,7 +128,7 @@ export function CartContents({ initialCart }: { initialCart: Cart }) {
                       }
                       disabled={status.kind === "busy" || line.quantity <= 1}
                       aria-label={`Decrease quantity of ${line.merchandise.product.title}`}
-                      className="px-3 py-1 text-base hover:text-terracotta-deep disabled:opacity-40"
+                      className="px-3 py-1 text-base hover:text-rose-deep disabled:opacity-40"
                     >
                       −
                     </button>
@@ -145,7 +145,7 @@ export function CartContents({ initialCart }: { initialCart: Cart }) {
                       }
                       disabled={status.kind === "busy" || line.quantity >= 99}
                       aria-label={`Increase quantity of ${line.merchandise.product.title}`}
-                      className="px-3 py-1 text-base hover:text-terracotta-deep disabled:opacity-40"
+                      className="px-3 py-1 text-base hover:text-rose-deep disabled:opacity-40"
                     >
                       +
                     </button>
@@ -154,7 +154,7 @@ export function CartContents({ initialCart }: { initialCart: Cart }) {
                     type="button"
                     onClick={() => mutate("DELETE", { lineId: line.id })}
                     disabled={status.kind === "busy"}
-                    className="text-terracotta underline underline-offset-2 disabled:opacity-60"
+                    className="text-rose underline underline-offset-2 disabled:opacity-60"
                   >
                     Remove
                   </button>
@@ -164,10 +164,10 @@ export function CartContents({ initialCart }: { initialCart: Cart }) {
           ))}
         </ul>
 
-        <aside className="h-fit rounded-card border border-ink/10 bg-cream-light p-5">
+        <aside className="h-fit rounded-card border border-rose/15 bg-shell p-5">
           <h2 className="font-serif text-xl">Summary</h2>
           <div className="mt-3 flex justify-between text-sm">
-            <span className="text-warmgray">Items</span>
+            <span className="text-mauve">Items</span>
             <span>{cart.totalQuantity}</span>
           </div>
           <div className="mt-2 flex justify-between font-semibold">
@@ -179,27 +179,27 @@ export function CartContents({ initialCart }: { initialCart: Cart }) {
               )}
             </span>
           </div>
-          <p className="mt-3 text-xs text-warmgray">
+          <p className="mt-3 text-xs text-mauve">
             Shipping and tax are calculated at checkout.
           </p>
 
           {cart.checkoutUrl ? (
             <a
               href={cart.checkoutUrl}
-              className="mt-5 block rounded-pill bg-terracotta px-5 py-2.5 text-center text-sm font-semibold text-cream"
+              className="mt-5 block rounded-pill bg-rose px-5 py-2.5 text-center text-sm font-semibold text-ivory"
             >
               {demoCheckout ? "Demo checkout" : "Checkout"}
             </a>
           ) : null}
           {demoCheckout ? (
-            <p className="mt-2 text-xs text-warmgray">
+            <p className="mt-2 text-xs text-mauve">
               Demo mode: checkout is not connected yet.
             </p>
           ) : null}
 
           <Link
             href="/shop"
-            className="mt-3 block text-center text-sm text-warmgray underline underline-offset-2"
+            className="mt-3 block text-center text-sm text-mauve underline underline-offset-2"
           >
             Keep shopping
           </Link>

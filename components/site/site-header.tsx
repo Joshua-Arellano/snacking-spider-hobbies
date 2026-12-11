@@ -21,7 +21,7 @@ export async function SiteHeader() {
   const name = settings.title || site.name;
 
   return (
-    <header className="sticky top-0 z-40 border-b border-ink/10 bg-cream/90 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-rose/15 bg-ivory/90 backdrop-blur">
       <Container className="flex items-center justify-between gap-3 py-3">
         <Logo name={name} />
 
@@ -30,8 +30,8 @@ export async function SiteHeader() {
             <NavLink
               key={link.href}
               href={link.href}
-              className="rounded-pill px-3 py-1.5 text-sm font-medium hover:bg-ink/5"
-              activeClassName="bg-ink/5 text-ink"
+              className="rounded-pill px-3 py-1.5 text-sm font-medium hover:bg-petal/40"
+              activeClassName="bg-petal/50 text-rose-deep"
             >
               {link.label}
             </NavLink>

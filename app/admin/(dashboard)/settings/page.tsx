@@ -43,7 +43,7 @@ export default async function AdminSettingsPage({
     <div className="space-y-6">
       <header>
         <h1 className="text-3xl">Settings</h1>
-        <p className="mt-1 text-warmgray">
+        <p className="mt-1 text-mauve">
           Site-wide content: title, tagline, donation note and socials.
         </p>
       </header>

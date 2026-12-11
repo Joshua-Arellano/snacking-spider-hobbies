@@ -47,7 +47,7 @@ export default async function AdminOrdersPage() {
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-3xl">Orders</h1>
-          <p className="mt-1 text-warmgray">
+          <p className="mt-1 text-mauve">
             Read-only overview. Fulfil orders in Shopify.
           </p>
         </div>
@@ -55,7 +55,7 @@ export default async function AdminOrdersPage() {
           href={shopifyAdminUrl("orders")}
           target="_blank"
           rel="noreferrer"
-          className="text-sm text-terracotta underline"
+          className="text-sm text-rose underline"
         >
           Open Shopify admin →
         </a>
@@ -73,15 +73,15 @@ export default async function AdminOrdersPage() {
                 <div>
                   <p className="font-medium">
                     {order.name}{" "}
-                    <span className="font-normal text-warmgray">
+                    <span className="font-normal text-mauve">
                       · {formatDate(order.createdAt)}
                     </span>
                   </p>
-                  <p className="text-sm text-warmgray">
+                  <p className="text-sm text-mauve">
                     {order.customer?.displayName ?? "Guest"}
                     {order.customer?.email ? ` · ${order.customer.email}` : ""}
                   </p>
-                  <ul className="mt-1 text-sm text-warmgray">
+                  <ul className="mt-1 text-sm text-mauve">
                     {order.lineItems.nodes.map((item, index) => (
                       <li key={`${order.id}-${index}`}>
                         {item.quantity}× {item.title}
@@ -108,7 +108,7 @@ export default async function AdminOrdersPage() {
                     href={adminOrderDeepLink(order.id)}
                     target="_blank"
                     rel="noreferrer"
-                    className="mt-2 inline-block text-sm text-terracotta underline"
+                    className="mt-2 inline-block text-sm text-rose underline"
                   >
                     Open in Shopify
                   </a>

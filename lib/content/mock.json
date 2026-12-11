@@ -2,7 +2,7 @@
   "settings": {
     "id": 1,
     "title": "Snacking Spider Hobbies",
-    "tagline": "Soft, strange and made by hand.",
+    "tagline": "Small-batch amigurumi, made to be kept.",
     "donation_note": "Every tip goes straight into yarn, stuffing and shipping supplies.",
     "contact_email": "hello@snackingspider.com",
     "socials": {
@@ -12,164 +12,247 @@
   },
   "gallery": [
     {
-      "id": "00000000-0000-4000-8000-000000000002",
-      "title": "Mushroom gatherer",
-      "image_url": "/demo/mushroom.jpg",
-      "description": "A tiny forager with a basket of felt mushrooms. Commissioned as a birthday gift.",
+      "id": "00000000-0000-4000-8000-000000000501",
+      "title": "Mushroom duo",
+      "image_url": "/products/mushroom-duo.jpg",
+      "description": "Two mushroom friends, photographed on the porch.",
       "tags": [
         "Amigurumi",
-        "Autumn"
+        "Woodland",
+        "Sets"
       ],
       "sort_order": 1,
       "published": true,
-      "created_at": "2026-09-02T10:00:00Z"
+      "created_at": "2026-10-11T10:00:00Z"
     },
     {
-      "id": "00000000-0000-4000-8000-000000000003",
-      "title": "Pumpkin patch",
-      "image_url": "/demo/pumpkins.jpg",
-      "description": "Six pumpkins in every orange I own.",
+      "id": "00000000-0000-4000-8000-000000000502",
+      "title": "Eevee-inspired fox",
+      "image_url": "/products/eevee-fox.jpg",
+      "description": "A caramel fox with oversized ears and a fluffy tail.",
+      "tags": [
+        "Amigurumi",
+        "Fox",
+        "Commissions"
+      ],
+      "sort_order": 2,
+      "published": true,
+      "created_at": "2026-10-12T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000503",
+      "title": "Moss spider",
+      "image_url": "/products/moss-spider.jpg",
+      "description": "A forest-floor spider in moss green and charcoal.",
+      "tags": [
+        "Amigurumi",
+        "Studio mascot"
+      ],
+      "sort_order": 3,
+      "published": true,
+      "created_at": "2026-10-13T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000504",
+      "title": "Pumpkin plush",
+      "image_url": "/products/pumpkin-plush.jpg",
+      "description": "A ribbed pumpkin with a curly green stem.",
       "tags": [
         "Amigurumi",
         "Autumn"
       ],
-      "sort_order": 2,
-      "published": true,
-      "created_at": "2026-08-21T10:00:00Z"
-    },
-    {
-      "id": "00000000-0000-4000-8000-000000000004",
-      "title": "Waffle blanket, cream",
-      "image_url": "/demo/blanket.jpg",
-      "description": "A lap blanket in cotton, made to survive the washing machine.",
-      "tags": [
-        "Home",
-        "Blankets"
-      ],
-      "sort_order": 3,
-      "published": true,
-      "created_at": "2026-08-10T10:00:00Z"
-    },
-    {
-      "id": "00000000-0000-4000-8000-000000000005",
-      "title": "Granny square tote",
-      "image_url": "/demo/tote.jpg",
-      "description": "Scrap yarn tote with a reinforced base.",
-      "tags": [
-        "Wearables",
-        "Bags"
-      ],
       "sort_order": 4,
       "published": true,
-      "created_at": "2026-07-28T10:00:00Z"
+      "created_at": "2026-10-14T10:00:00Z"
     },
     {
-      "id": "00000000-0000-4000-8000-000000000006",
-      "title": "Market day cardi",
-      "image_url": "/demo/cardigan.jpg",
-      "description": "Oversized cardigan in a soft mustard blend.",
+      "id": "00000000-0000-4000-8000-000000000505",
+      "title": "Squid quartet",
+      "image_url": "/products/squid-quartet.jpg",
+      "description": "Four tiny squids in pink, grey, yellow and purple.",
       "tags": [
-        "Wearables"
+        "Amigurumi",
+        "Sea life",
+        "Sets"
       ],
       "sort_order": 5,
       "published": true,
-      "created_at": "2026-07-11T10:00:00Z"
+      "created_at": "2026-10-15T10:00:00Z"
     },
     {
-      "id": "00000000-0000-4000-8000-000000000007",
-      "title": "Studio shelf",
-      "image_url": "/demo/yarn.jpg",
-      "description": "Where the yarn lives. Organised for about four minutes.",
+      "id": "00000000-0000-4000-8000-000000000506",
+      "title": "Sunny cow",
+      "image_url": "/products/sunny-cow.jpg",
+      "description": "A cream-and-yellow calf with floppy ears.",
       "tags": [
-        "Studio"
+        "Amigurumi",
+        "Farmyard"
       ],
       "sort_order": 6,
       "published": true,
-      "created_at": "2026-06-30T10:00:00Z"
+      "created_at": "2026-10-16T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000507",
+      "title": "Clownfish plush",
+      "image_url": "/products/clownfish-plush.jpg",
+      "description": "A black-and-white clownfish with a soft fringe fin.",
+      "tags": [
+        "Amigurumi",
+        "Sea life"
+      ],
+      "sort_order": 7,
+      "published": true,
+      "created_at": "2026-10-17T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000508",
+      "title": "Mermaid cat",
+      "image_url": "/products/mermaid-cat.jpg",
+      "description": "A pink-and-plum cat with a scalloped tail.",
+      "tags": [
+        "Amigurumi",
+        "Mermaid",
+        "Commissions"
+      ],
+      "sort_order": 8,
+      "published": true,
+      "created_at": "2026-10-18T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000509",
+      "title": "Mushroom friend",
+      "image_url": "/products/mushroom-friend.jpg",
+      "description": "A single spotted mushroom with a shy smile.",
+      "tags": [
+        "Amigurumi",
+        "Woodland"
+      ],
+      "sort_order": 9,
+      "published": true,
+      "created_at": "2026-10-19T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000510",
+      "title": "Donut critter",
+      "image_url": "/products/donut-critter.jpg",
+      "description": "A golden donut with a tiny face.",
+      "tags": [
+        "Amigurumi",
+        "Sweet treats"
+      ],
+      "sort_order": 10,
+      "published": true,
+      "created_at": "2026-10-20T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000511",
+      "title": "Forest spider",
+      "image_url": "/products/forest-spider.jpg",
+      "description": "A deep-green spider with a shy face.",
+      "tags": [
+        "Amigurumi",
+        "Studio mascot"
+      ],
+      "sort_order": 11,
+      "published": true,
+      "created_at": "2026-10-21T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000512",
+      "title": "Goo dragon pair",
+      "image_url": "/products/lavender-goo-dragon.jpg",
+      "description": "A squishy lavender dragon with a curly tail.",
+      "tags": [
+        "Amigurumi",
+        "Dragon"
+      ],
+      "sort_order": 12,
+      "published": true,
+      "created_at": "2026-10-22T10:00:00Z"
     }
   ],
   "portfolio": [
     {
-      "id": "00000000-0000-4000-8000-000000000101",
-      "slug": "the-mushroom-gatherer",
-      "title": "The mushroom gatherer",
-      "summary": "A custom amigurumi forager with a removable basket, made in three weeks.",
-      "body": "## The brief\n\nA birthday gift for someone who collects mushrooms and miniature things. The only hard requirement: the basket had to come off.\n\n## The build\n\nWe settled on a 20cm doll with a pressed-felt hat and a wire-free basket so it could be played with. I sent photos after the head, the body and the final assembly.\n\n## What I learned\n\nSmall accessories take almost as long as the main piece. The basket alone was two evenings of prototyping.",
-      "cover_image": "/demo/mushroom.jpg",
+      "id": "00000000-0000-4000-8000-000000000701",
+      "slug": "eevee-for-a-birthday",
+      "title": "Eevee for a birthday",
+      "summary": "A caramel fox made as a surprise gift, with a softer palette and a bigger tail.",
+      "body": "## The brief\n\nA birthday gift for someone who loves foxes. The request: oversized ears, a cream ruff and a tail that could be held.\n\n## The build\n\nI used a soft caramel acrylic, brushed the tail lightly and reinforced the neck so the head stays up. Progress photos went out at the head, body and assembly stages.\n\n## The result\n\nThe fox now lives on a bookshelf and is apparently 'very good at supervising homework'.",
+      "cover_image": "/products/eevee-fox.jpg",
       "tags": [
-        "Amigurumi",
+        "Fox",
         "Gift"
       ],
       "published": true,
-      "created_at": "2026-09-04T10:00:00Z"
+      "created_at": "2026-11-11T10:00:00Z"
     },
     {
-      "id": "00000000-0000-4000-8000-000000000102",
-      "slug": "waffle-blanket-in-cream",
-      "title": "Waffle blanket in cream",
-      "summary": "A machine-washable lap blanket built for a house with two dogs.",
-      "body": "## The brief\n\nA blanket that could go in the wash every week without shrinking or pilling. Colour palette: cream, oatmeal and one stripe of rust.\n\n## The build\n\nCotton-acrylic blend, waffle stitch, 120cm square. The stitch eats yarn, so the final piece used fourteen balls.\n\n## The result\n\nIt has survived six months of dogs and one accidental hot wash.",
-      "cover_image": "/demo/blanket-bed.jpg",
+      "id": "00000000-0000-4000-8000-000000000702",
+      "slug": "moss-spider-commission",
+      "title": "Moss spider commission",
+      "summary": "A deep-green spider built for a plant shelf, with a weighted base and careful legs.",
+      "body": "## The brief\n\nA studio mascot for a plant corner. It had to sit without flopping and survive occasional handling.\n\n## The build\n\nMossy green yarn, a weighted base and reinforced leg joins. The face is embroidered so there are no small parts.\n\n## The result\n\nIt sits on a shelf between two pothos and has not fallen once.",
+      "cover_image": "/products/moss-spider.jpg",
       "tags": [
-        "Home",
-        "Blankets"
+        "Studio mascot",
+        "Commission"
       ],
       "published": true,
-      "created_at": "2026-08-12T10:00:00Z"
+      "created_at": "2026-11-12T10:00:00Z"
     },
     {
-      "id": "00000000-0000-4000-8000-000000000103",
-      "slug": "market-tote-prototype",
-      "title": "Market tote prototype",
-      "summary": "Turning a pile of leftovers into a bag that can carry a week of vegetables.",
-      "body": "## The brief\n\nNo brief. I wanted to use up the scrap basket and test a reinforced base.\n\n## The build\n\nGranny squares for the body, a double-thickness base, and cotton handles stitched through the lining. The first version sagged. The second one did not.\n\n## The result\n\nIt now carries potatoes. The pattern is not written up yet.",
-      "cover_image": "/demo/tote-handbag.jpg",
+      "id": "00000000-0000-4000-8000-000000000703",
+      "slug": "mushroom-duo-for-a-shelf",
+      "title": "Mushroom duo for a shelf",
+      "summary": "Two mushroom friends in red and tan, sized to sit together.",
+      "body": "## The brief\n\nA pair, not a set of identical twins: one red, one tan, both with small embroidered faces.\n\n## The build\n\nA dense stitch so the caps hold their shape, with felt spots stitched down rather than glued. The stems are lightly weighted.\n\n## The result\n\nThey live on a shelf with a small fern and a lot of dusting.",
+      "cover_image": "/products/mushroom-duo.jpg",
       "tags": [
-        "Wearables",
-        "Bags",
-        "Scrap yarn"
+        "Woodland",
+        "Gift"
       ],
       "published": true,
-      "created_at": "2026-07-30T10:00:00Z"
+      "created_at": "2026-11-13T10:00:00Z"
     }
   ],
   "posts": [
     {
-      "id": "00000000-0000-4000-8000-000000000201",
-      "slug": "what-i-learned-making-fifty-pumpkins",
-      "title": "What I learned making fifty pumpkins",
-      "body": "Fifty pumpkins sounded like a good idea in August. Here is the short version: batch the stems, buy more orange than you think, and never promise a pumpkin a day.\n\n## Batch everything\n\nThe first ten took an evening each. The last twenty took four minutes. Same pattern, different rhythm.\n\n## The honest bit\n\nBy pumpkin thirty I never wanted to see one again. That is normal. Take the break.",
-      "cover_image": "/demo/pumpkins.jpg",
+      "id": "00000000-0000-4000-8000-000000000901",
+      "slug": "how-a-plushie-gets-made",
+      "title": "How a plushie gets made",
+      "body": "A plushie starts as a sketch and a pile of yarn. Then it gets a face, and everything changes.\n\n## The awkward stage\n\nEvery piece looks strange before the face goes on. The head is too round, the ears are too big, the stuffing is uneven. This is normal.\n\n## The slow part\n\nAssembly takes longer than stitching. I pin, check the balance, unpin, and try again until it sits right.\n\n## The last bit\n\nFaces are embroidered, not glued. It takes longer, but it survives being loved.",
+      "cover_image": "/products/cow-and-calf.jpg",
       "published": true,
-      "published_at": "2026-09-06T10:00:00Z",
-      "created_at": "2026-09-06T10:00:00Z"
+      "published_at": "2026-09-11T10:00:00Z",
+      "created_at": "2026-09-11T10:00:00Z"
     },
     {
-      "id": "00000000-0000-4000-8000-000000000202",
-      "slug": "a-workshop-that-fits-in-a-corner",
-      "title": "A workshop that fits in a corner",
-      "body": "You do not need a room. You need a chair, a lamp, and a way to stop the cat from sitting on the project.\n\n## The corner\n\nOne shelf for yarn, one basket for the current project, one box for everything else. If it does not fit, it is not in rotation.\n\n## The lamp\n\nBuy the lamp. Your eyes will thank you.",
-      "cover_image": "/demo/yarn-studio.jpg",
+      "id": "00000000-0000-4000-8000-000000000902",
+      "slug": "yarn-colour-and-a-patient-cat",
+      "title": "Yarn, colour and a very patient cat",
+      "body": "Choosing colours is the best part of the job, and the most distracting.\n\n## Start with one\n\nOne colour has to carry the piece. For the squid quartet it was the pink; everything else came after.\n\n## Test in daylight\n\nPhone photos lie. Take the yarn to a window.\n\n## The cat\n\nShe is not helping. She is supervising.",
+      "cover_image": "/products/squid-quartet.jpg",
       "published": true,
-      "published_at": "2026-08-18T10:00:00Z",
-      "created_at": "2026-08-18T10:00:00Z"
+      "published_at": "2026-09-12T10:00:00Z",
+      "created_at": "2026-09-12T10:00:00Z"
     },
     {
-      "id": "00000000-0000-4000-8000-000000000203",
-      "slug": "how-commissions-actually-work",
-      "title": "How commissions actually work",
-      "body": "People often apologise for their ideas. Please stop. A rough idea and a colour is enough to start.\n\n## The conversation\n\nYou send the form. I ask two or three questions. Then I send a quote with a timeline.\n\n## The deposit\n\nA deposit holds your place in the queue. The rest is due before shipping.\n\n## The photos\n\nYou get progress photos at the awkward stages. Yes, the head looks strange before the face goes on.",
-      "cover_image": "/demo/bunny.jpg",
+      "id": "00000000-0000-4000-8000-000000000903",
+      "slug": "commissioning-a-one-off",
+      "title": "Commissioning a one-off",
+      "body": "You do not need a pattern or a technical drawing. A character, a palette and a rough size is enough to start.\n\n## The first message\n\nTell me what it is for and anything that matters: colours to avoid, a deadline, whether it will be handled.\n\n## The quote\n\nYou get a price, a timeline and the questions I still need answered.\n\n## The photos\n\nYou see the awkward stages. Yes, the head looks strange before the face goes on.",
+      "cover_image": "/products/mermaid-cat.jpg",
       "published": true,
-      "published_at": "2026-07-22T10:00:00Z",
-      "created_at": "2026-07-22T10:00:00Z"
+      "published_at": "2026-09-13T10:00:00Z",
+      "created_at": "2026-09-13T10:00:00Z"
     }
   ],
   "testimonials": [
     {
       "id": "00000000-0000-4000-8000-000000000301",
       "author": "Mara",
-      "quote": "The mushroom gatherer made my sister cry. Worth every penny, and the progress photos were half the fun.",
+      "quote": "The Eevee fox made my sister cry. Worth every penny, and the progress photos were half the fun.",
       "avatar_url": null,
       "published": true,
       "created_at": "2026-09-05T10:00:00Z"
@@ -177,7 +260,7 @@
     {
       "id": "00000000-0000-4000-8000-000000000302",
       "author": "Jonah",
-      "quote": "I asked for a blanket that could survive two dogs. Six months later it still looks new.",
+      "quote": "I asked for a spider that could survive a plant shelf. It has survived two moves and a cat.",
       "avatar_url": null,
       "published": true,
       "created_at": "2026-08-14T10:00:00Z"
@@ -185,7 +268,7 @@
     {
       "id": "00000000-0000-4000-8000-000000000303",
       "author": "Priya",
-      "quote": "Clear quotes, honest timelines, and a tiny spider keyring that lives on my keys. Lovely to work with.",
+      "quote": "Clear quotes, honest timelines, and a tiny mushroom that lives on my desk. Lovely to work with.",
       "avatar_url": null,
       "published": true,
       "created_at": "2026-07-19T10:00:00Z"
@@ -193,7 +276,7 @@
     {
       "id": "00000000-0000-4000-8000-000000000304",
       "author": "Alex",
-      "quote": "The cardigan fits like it was made for me, because it was. The whole process felt easy.",
+      "quote": "The mermaid cat was made for my daughter and has not left her bed since. The whole process felt easy.",
       "avatar_url": null,
       "published": true,
       "created_at": "2026-06-28T10:00:00Z"
@@ -203,7 +286,7 @@
     {
       "id": "00000000-0000-4000-8000-000000000401",
       "question": "How long does a commission take?",
-      "answer": "Small pieces take one to two weeks. Dolls and wearables are usually two to three weeks. Blankets and large projects are six to eight weeks. Your quote confirms the timeline.",
+      "answer": "Small pieces take one to two weeks. Larger plushies and sets are usually two to three weeks. Big commissions take six to eight weeks. Your quote confirms the timeline.",
       "sort_order": 1
     },
     {
@@ -215,7 +298,7 @@
     {
       "id": "00000000-0000-4000-8000-000000000403",
       "question": "Can I send my own yarn?",
-      "answer": "Yes, for most projects. Message me first so we can check the weight and fibre suits the pattern.",
+      "answer": "Yes, for most projects. Message me first so we can check the weight and fibre suits the piece.",
       "sort_order": 3
     },
     {
@@ -240,34 +323,34 @@
   "products": [
     {
       "id": "prod-1",
-      "handle": "pumpkin-spice-amigurumi",
-      "title": "Pumpkin spice amigurumi",
-      "description": "A palm-sized pumpkin with a soft ribbed shell and a little curl of vine.",
-      "descriptionHtml": "<p>Cotton yarn, stuffed firmly, about 12cm across.</p>",
+      "handle": "clownfish-plush",
+      "title": "Clownfish plush",
+      "description": "A bold little clownfish in black and white, with a soft fringe fin and a cheeky face.",
+      "descriptionHtml": "<p>About 22cm long. Acrylic yarn, firmly stuffed, safety eyes.</p>",
       "vendor": "Snacking Spider Hobbies",
       "productType": "Amigurumi",
       "tags": [
-        "Autumn",
-        "made-to-order"
+        "Sea life",
+        "Ready to ship"
       ],
       "availableForSale": true,
       "featuredImage": {
-        "url": "/demo/pumpkin.jpg",
-        "altText": "Handmade crochet pumpkins"
+        "url": "/products/clownfish-plush.jpg",
+        "altText": "Clownfish plush"
       },
       "images": [
         {
-          "url": "/demo/pumpkin.jpg",
-          "altText": "Handmade crochet pumpkins"
+          "url": "/products/clownfish-plush.jpg",
+          "altText": "Clownfish plush"
         }
       ],
       "variants": [
         {
-          "id": "gid://demo/ProductVariant/1",
+          "id": "gid://demo/ProductVariant/201",
           "title": "Default Title",
           "availableForSale": true,
           "price": {
-            "amount": "38.00",
+            "amount": "64.00",
             "currencyCode": "USD"
           },
           "selectedOptions": []
@@ -275,42 +358,185 @@
       ],
       "priceRange": {
         "minVariantPrice": {
-          "amount": "38.00",
+          "amount": "64.00",
           "currencyCode": "USD"
         },
         "maxVariantPrice": {
-          "amount": "38.00",
+          "amount": "64.00",
           "currencyCode": "USD"
         }
       },
-      "updatedAt": "2026-09-01T10:00:00Z"
+      "updatedAt": "2026-12-01T10:00:00Z"
     },
     {
       "id": "prod-2",
-      "handle": "mushroom-forest-set",
-      "title": "Mushroom forest set",
-      "description": "Three mushrooms in three sizes, each with a different spotted cap.",
-      "descriptionHtml": "<p>A small set for a shelf or a very lucky child.</p>",
+      "handle": "sunny-cow",
+      "title": "Sunny cow",
+      "description": "A cream-and-yellow calf with floppy ears and a very calm expression.",
+      "descriptionHtml": "<p>About 20cm tall. Soft acrylic yarn and embroidered details.</p>",
       "vendor": "Snacking Spider Hobbies",
       "productType": "Amigurumi",
       "tags": [
-        "Woodland",
-        "Gift"
+        "Farmyard",
+        "Ready to ship"
       ],
       "availableForSale": true,
       "featuredImage": {
-        "url": "/demo/mushroom.jpg",
-        "altText": "Crochet amigurumi figures"
+        "url": "/products/sunny-cow.jpg",
+        "altText": "Sunny cow"
       },
       "images": [
         {
-          "url": "/demo/mushroom.jpg",
-          "altText": "Crochet amigurumi figures"
+          "url": "/products/sunny-cow.jpg",
+          "altText": "Sunny cow"
         }
       ],
       "variants": [
         {
-          "id": "gid://demo/ProductVariant/2",
+          "id": "gid://demo/ProductVariant/202",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "58.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "58.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "58.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-12-02T10:00:00Z"
+    },
+    {
+      "id": "prod-3",
+      "handle": "cow-and-calf-set",
+      "title": "Cow and calf set",
+      "description": "A matching cow and calf, made as a pair for a nursery shelf.",
+      "descriptionHtml": "<p>Two pieces, about 24cm and 14cm. Made to order in two to three weeks.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Farmyard",
+        "Made to order",
+        "Set"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/products/cow-and-calf.jpg",
+        "altText": "Cow and calf set"
+      },
+      "images": [
+        {
+          "url": "/products/cow-and-calf.jpg",
+          "altText": "Cow and calf set"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/203",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "96.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "96.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "96.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-12-03T10:00:00Z"
+    },
+    {
+      "id": "prod-4",
+      "handle": "eevee-fox",
+      "title": "Eevee-inspired fox",
+      "description": "A caramel fox with oversized ears, a cream ruff and a fluffy tail.",
+      "descriptionHtml": "<p>About 26cm tall. Made to order; colours can be adjusted.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Fox",
+        "Made to order"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/products/eevee-fox.jpg",
+        "altText": "Eevee-inspired fox"
+      },
+      "images": [
+        {
+          "url": "/products/eevee-fox.jpg",
+          "altText": "Eevee-inspired fox"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/204",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "78.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "78.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "78.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-12-04T10:00:00Z"
+    },
+    {
+      "id": "prod-5",
+      "handle": "lavender-goo-dragon",
+      "title": "Goo dragon pair",
+      "description": "A pair of goo dragons in soft yellow and lavender, each with a sleepy face.",
+      "descriptionHtml": "<p>About 18cm each. Chenille-style yarn, very soft.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Dragon",
+        "Sets",
+        "Ready to ship"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/products/lavender-goo-dragon.jpg",
+        "altText": "Lavender goo dragon"
+      },
+      "images": [
+        {
+          "url": "/products/lavender-goo-dragon.jpg",
+          "altText": "Lavender goo dragon"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/205",
           "title": "Default Title",
           "availableForSale": true,
           "price": {
@@ -330,281 +556,85 @@
           "currencyCode": "USD"
         }
       },
-      "updatedAt": "2026-08-30T10:00:00Z"
-    },
-    {
-      "id": "prod-3",
-      "handle": "market-day-cardigan",
-      "title": "Market day cardigan",
-      "description": "An oversized mustard cardigan with deep pockets and a soft drape.",
-      "descriptionHtml": "<p>Sizes S to XXL. Made to order in about three weeks.</p>",
-      "vendor": "Snacking Spider Hobbies",
-      "productType": "Wearables",
-      "tags": [
-        "made-to-order",
-        "Autumn"
-      ],
-      "availableForSale": true,
-      "featuredImage": {
-        "url": "/demo/cardigan.jpg",
-        "altText": "Crochet cardigan"
-      },
-      "images": [
-        {
-          "url": "/demo/cardigan.jpg",
-          "altText": "Crochet cardigan"
-        }
-      ],
-      "variants": [
-        {
-          "id": "gid://demo/ProductVariant/3",
-          "title": "Small",
-          "availableForSale": true,
-          "price": {
-            "amount": "128.00",
-            "currencyCode": "USD"
-          },
-          "selectedOptions": [
-            {
-              "name": "Size",
-              "value": "Small"
-            }
-          ]
-        },
-        {
-          "id": "gid://demo/ProductVariant/4",
-          "title": "Medium",
-          "availableForSale": true,
-          "price": {
-            "amount": "128.00",
-            "currencyCode": "USD"
-          },
-          "selectedOptions": [
-            {
-              "name": "Size",
-              "value": "Medium"
-            }
-          ]
-        },
-        {
-          "id": "gid://demo/ProductVariant/5",
-          "title": "Large",
-          "availableForSale": true,
-          "price": {
-            "amount": "136.00",
-            "currencyCode": "USD"
-          },
-          "selectedOptions": [
-            {
-              "name": "Size",
-              "value": "Large"
-            }
-          ]
-        }
-      ],
-      "priceRange": {
-        "minVariantPrice": {
-          "amount": "128.00",
-          "currencyCode": "USD"
-        },
-        "maxVariantPrice": {
-          "amount": "136.00",
-          "currencyCode": "USD"
-        }
-      },
-      "updatedAt": "2026-08-25T10:00:00Z"
-    },
-    {
-      "id": "prod-4",
-      "handle": "waffle-lap-blanket",
-      "title": "Waffle lap blanket",
-      "description": "A machine-washable lap blanket in cream and oatmeal, with one rust stripe.",
-      "descriptionHtml": "<p>Cotton-acrylic blend, 120cm square.</p>",
-      "vendor": "Snacking Spider Hobbies",
-      "productType": "Home",
-      "tags": [
-        "Blankets",
-        "made-to-order"
-      ],
-      "availableForSale": true,
-      "featuredImage": {
-        "url": "/demo/blanket.jpg",
-        "altText": "Crochet blanket"
-      },
-      "images": [
-        {
-          "url": "/demo/blanket.jpg",
-          "altText": "Crochet blanket"
-        }
-      ],
-      "variants": [
-        {
-          "id": "gid://demo/ProductVariant/6",
-          "title": "Default Title",
-          "availableForSale": true,
-          "price": {
-            "amount": "165.00",
-            "currencyCode": "USD"
-          },
-          "selectedOptions": []
-        }
-      ],
-      "priceRange": {
-        "minVariantPrice": {
-          "amount": "165.00",
-          "currencyCode": "USD"
-        },
-        "maxVariantPrice": {
-          "amount": "165.00",
-          "currencyCode": "USD"
-        }
-      },
-      "updatedAt": "2026-08-20T10:00:00Z"
-    },
-    {
-      "id": "prod-5",
-      "handle": "granny-square-tote",
-      "title": "Granny square tote",
-      "description": "A scrap-yarn tote with a reinforced base that can carry a week of vegetables.",
-      "descriptionHtml": "<p>Each bag is different because the scraps are different.</p>",
-      "vendor": "Snacking Spider Hobbies",
-      "productType": "Wearables",
-      "tags": [
-        "Bags",
-        "Scrap yarn"
-      ],
-      "availableForSale": true,
-      "featuredImage": {
-        "url": "/demo/tote.jpg",
-        "altText": "Crochet tote bag"
-      },
-      "images": [
-        {
-          "url": "/demo/tote.jpg",
-          "altText": "Crochet tote bag"
-        }
-      ],
-      "variants": [
-        {
-          "id": "gid://demo/ProductVariant/7",
-          "title": "Default Title",
-          "availableForSale": true,
-          "price": {
-            "amount": "72.00",
-            "currencyCode": "USD"
-          },
-          "selectedOptions": []
-        }
-      ],
-      "priceRange": {
-        "minVariantPrice": {
-          "amount": "72.00",
-          "currencyCode": "USD"
-        },
-        "maxVariantPrice": {
-          "amount": "72.00",
-          "currencyCode": "USD"
-        }
-      },
-      "updatedAt": "2026-08-15T10:00:00Z"
+      "updatedAt": "2026-12-05T10:00:00Z"
     },
     {
       "id": "prod-6",
-      "handle": "tiny-spider-keyring",
-      "title": "Tiny spider keyring",
-      "description": "A palm-sized spider with a brass ring. Legs reinforced so they survive pockets.",
-      "descriptionHtml": "<p>About 6cm across. Choose ink or terracotta.</p>",
+      "handle": "mushroom-duo",
+      "title": "Mushroom duo",
+      "description": "Two mushroom friends in red and tan, each with a little embroidered face.",
+      "descriptionHtml": "<p>About 16cm and 19cm. Acrylic yarn and felt spots.</p>",
       "vendor": "Snacking Spider Hobbies",
       "productType": "Amigurumi",
       "tags": [
-        "Gift",
-        "made-to-order"
+        "Woodland",
+        "Set"
       ],
       "availableForSale": true,
       "featuredImage": {
-        "url": "/demo/trinkets.jpg",
-        "altText": "Small crochet accessories"
+        "url": "/products/mushroom-duo.jpg",
+        "altText": "Mushroom duo"
       },
       "images": [
         {
-          "url": "/demo/trinkets.jpg",
-          "altText": "Small crochet accessories"
+          "url": "/products/mushroom-duo.jpg",
+          "altText": "Mushroom duo"
         }
       ],
       "variants": [
         {
-          "id": "gid://demo/ProductVariant/8",
-          "title": "Ink",
+          "id": "gid://demo/ProductVariant/206",
+          "title": "Default Title",
           "availableForSale": true,
           "price": {
-            "amount": "16.00",
+            "amount": "52.00",
             "currencyCode": "USD"
           },
-          "selectedOptions": [
-            {
-              "name": "Colour",
-              "value": "Ink"
-            }
-          ]
-        },
-        {
-          "id": "gid://demo/ProductVariant/9",
-          "title": "Terracotta",
-          "availableForSale": true,
-          "price": {
-            "amount": "16.00",
-            "currencyCode": "USD"
-          },
-          "selectedOptions": [
-            {
-              "name": "Colour",
-              "value": "Terracotta"
-            }
-          ]
+          "selectedOptions": []
         }
       ],
       "priceRange": {
         "minVariantPrice": {
-          "amount": "16.00",
+          "amount": "52.00",
           "currencyCode": "USD"
         },
         "maxVariantPrice": {
-          "amount": "16.00",
+          "amount": "52.00",
           "currencyCode": "USD"
         }
       },
-      "updatedAt": "2026-08-05T10:00:00Z"
+      "updatedAt": "2026-12-06T10:00:00Z"
     },
     {
       "id": "prod-7",
-      "handle": "sunburst-granny-square-pattern",
-      "title": "Sunburst granny square pattern",
-      "description": "A printable PDF pattern for the sunburst square, with stitch charts.",
-      "descriptionHtml": "<p>Instant download. Written in US crochet terms.</p>",
+      "handle": "mushroom-friend",
+      "title": "Mushroom friend",
+      "description": "A single spotted mushroom with a round cap and a shy smile.",
+      "descriptionHtml": "<p>About 15cm. A pocket-sized companion.</p>",
       "vendor": "Snacking Spider Hobbies",
-      "productType": "Patterns",
+      "productType": "Amigurumi",
       "tags": [
-        "Digital",
-        "Beginner"
+        "Woodland",
+        "Ready to ship"
       ],
       "availableForSale": true,
       "featuredImage": {
-        "url": "/demo/pattern.jpg",
-        "altText": "Crochet pattern"
+        "url": "/products/mushroom-friend.jpg",
+        "altText": "Mushroom friend"
       },
       "images": [
         {
-          "url": "/demo/pattern.jpg",
-          "altText": "Crochet pattern"
+          "url": "/products/mushroom-friend.jpg",
+          "altText": "Mushroom friend"
         }
       ],
       "variants": [
         {
-          "id": "gid://demo/ProductVariant/10",
+          "id": "gid://demo/ProductVariant/207",
           "title": "Default Title",
           "availableForSale": true,
           "price": {
-            "amount": "6.00",
+            "amount": "30.00",
             "currencyCode": "USD"
           },
           "selectedOptions": []
@@ -612,46 +642,46 @@
       ],
       "priceRange": {
         "minVariantPrice": {
-          "amount": "6.00",
+          "amount": "30.00",
           "currencyCode": "USD"
         },
         "maxVariantPrice": {
-          "amount": "6.00",
+          "amount": "30.00",
           "currencyCode": "USD"
         }
       },
-      "updatedAt": "2026-07-25T10:00:00Z"
+      "updatedAt": "2026-12-07T10:00:00Z"
     },
     {
       "id": "prod-8",
-      "handle": "crochet-plant-hanger",
-      "title": "Crochet plant hanger",
-      "description": "A soft plant hanger for a 12cm pot, with a brass ring and adjustable length.",
-      "descriptionHtml": "<p>Works indoors. Bring the plant in during frost.</p>",
+      "handle": "sunshine-mouse",
+      "title": "Sunshine mouse",
+      "description": "A bright yellow mouse with red cheeks and a lightning-bolt tail.",
+      "descriptionHtml": "<p>The last one found a home. A made-to-order version can be commissioned.</p>",
       "vendor": "Snacking Spider Hobbies",
-      "productType": "Home",
+      "productType": "Amigurumi",
       "tags": [
-        "Home",
-        "Gift"
+        "Mouse",
+        "Sold out"
       ],
       "availableForSale": false,
       "featuredImage": {
-        "url": "/demo/plant-hanger.jpg",
-        "altText": "Crochet home decor"
+        "url": "/products/sunshine-mouse.jpg",
+        "altText": "Sunshine mouse"
       },
       "images": [
         {
-          "url": "/demo/plant-hanger.jpg",
-          "altText": "Crochet home decor"
+          "url": "/products/sunshine-mouse.jpg",
+          "altText": "Sunshine mouse"
         }
       ],
       "variants": [
         {
-          "id": "gid://demo/ProductVariant/11",
+          "id": "gid://demo/ProductVariant/208",
           "title": "Default Title",
           "availableForSale": false,
           "price": {
-            "amount": "28.00",
+            "amount": "74.00",
             "currencyCode": "USD"
           },
           "selectedOptions": []
@@ -659,15 +689,344 @@
       ],
       "priceRange": {
         "minVariantPrice": {
-          "amount": "28.00",
+          "amount": "74.00",
           "currencyCode": "USD"
         },
         "maxVariantPrice": {
-          "amount": "28.00",
+          "amount": "74.00",
           "currencyCode": "USD"
         }
       },
-      "updatedAt": "2026-07-10T10:00:00Z"
+      "updatedAt": "2026-12-08T10:00:00Z"
+    },
+    {
+      "id": "prod-9",
+      "handle": "donut-critter",
+      "title": "Donut critter",
+      "description": "A golden donut with a tiny face and a chocolate-frosted top.",
+      "descriptionHtml": "<p>About 12cm. A small, silly desk friend.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Sweet treats",
+        "Ready to ship"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/products/donut-critter.jpg",
+        "altText": "Donut critter"
+      },
+      "images": [
+        {
+          "url": "/products/donut-critter.jpg",
+          "altText": "Donut critter"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/209",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "36.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "36.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "36.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-12-09T10:00:00Z"
+    },
+    {
+      "id": "prod-10",
+      "handle": "pumpkin-plush",
+      "title": "Pumpkin plush",
+      "description": "A ribbed pumpkin in burnt orange with a curly green stem.",
+      "descriptionHtml": "<p>About 14cm across. A seasonal favourite.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Autumn",
+        "Ready to ship"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/products/pumpkin-plush.jpg",
+        "altText": "Pumpkin plush"
+      },
+      "images": [
+        {
+          "url": "/products/pumpkin-plush.jpg",
+          "altText": "Pumpkin plush"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/210",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "38.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "38.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "38.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-12-10T10:00:00Z"
+    },
+    {
+      "id": "prod-11",
+      "handle": "snacking-spider",
+      "title": "Snacking spider",
+      "description": "The studio mascot: a round spider in deep green with a tiny yarn strand.",
+      "descriptionHtml": "<p>The first studio spider sold quickly. Join the newsletter for the next batch.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Studio mascot",
+        "Sold out"
+      ],
+      "availableForSale": false,
+      "featuredImage": {
+        "url": "/products/snacking-spider.jpg",
+        "altText": "Snacking spider"
+      },
+      "images": [
+        {
+          "url": "/products/snacking-spider.jpg",
+          "altText": "Snacking spider"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/211",
+          "title": "Default Title",
+          "availableForSale": false,
+          "price": {
+            "amount": "44.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "44.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "44.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-12-11T10:00:00Z"
+    },
+    {
+      "id": "prod-12",
+      "handle": "squid-quartet",
+      "title": "Squid quartet",
+      "description": "Four small squids in pink, grey, yellow and purple, each with curled tentacles.",
+      "descriptionHtml": "<p>About 10cm each. Sold as a set of four.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Sea life",
+        "Set of four"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/products/squid-quartet.jpg",
+        "altText": "Squid quartet"
+      },
+      "images": [
+        {
+          "url": "/products/squid-quartet.jpg",
+          "altText": "Squid quartet"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/212",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "68.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "68.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "68.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-12-12T10:00:00Z"
+    },
+    {
+      "id": "prod-13",
+      "handle": "mermaid-cat",
+      "title": "Mermaid cat",
+      "description": "A pink-and-plum cat with a scalloped mermaid tail and a soft ruff.",
+      "descriptionHtml": "<p>About 28cm. Made to order in about three weeks.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Mermaid",
+        "Made to order"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/products/mermaid-cat.jpg",
+        "altText": "Mermaid cat"
+      },
+      "images": [
+        {
+          "url": "/products/mermaid-cat.jpg",
+          "altText": "Mermaid cat"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/213",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "88.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "88.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "88.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-12-13T10:00:00Z"
+    },
+    {
+      "id": "prod-14",
+      "handle": "moss-spider",
+      "title": "Moss spider",
+      "description": "A forest-floor spider in mossy green and charcoal, with eight careful legs.",
+      "descriptionHtml": "<p>About 18cm. Made to order; each one is slightly different.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Studio mascot",
+        "Made to order"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/products/moss-spider.jpg",
+        "altText": "Moss spider"
+      },
+      "images": [
+        {
+          "url": "/products/moss-spider.jpg",
+          "altText": "Moss spider"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/214",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "44.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "44.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "44.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-12-14T10:00:00Z"
+    },
+    {
+      "id": "prod-15",
+      "handle": "forest-spider",
+      "title": "Forest spider",
+      "description": "A deep-green spider with a soft round body and a shy face.",
+      "descriptionHtml": "<p>About 18cm. One of a small batch.</p>",
+      "vendor": "Snacking Spider Hobbies",
+      "productType": "Amigurumi",
+      "tags": [
+        "Studio mascot",
+        "Ready to ship"
+      ],
+      "availableForSale": true,
+      "featuredImage": {
+        "url": "/products/forest-spider.jpg",
+        "altText": "Forest spider"
+      },
+      "images": [
+        {
+          "url": "/products/forest-spider.jpg",
+          "altText": "Forest spider"
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://demo/ProductVariant/215",
+          "title": "Default Title",
+          "availableForSale": true,
+          "price": {
+            "amount": "44.00",
+            "currencyCode": "USD"
+          },
+          "selectedOptions": []
+        }
+      ],
+      "priceRange": {
+        "minVariantPrice": {
+          "amount": "44.00",
+          "currencyCode": "USD"
+        },
+        "maxVariantPrice": {
+          "amount": "44.00",
+          "currencyCode": "USD"
+        }
+      },
+      "updatedAt": "2026-12-15T10:00:00Z"
     },
     {
       "id": "prod-donation",
@@ -681,8 +1040,16 @@
         "donation"
       ],
       "availableForSale": true,
-      "featuredImage": null,
-      "images": [],
+      "featuredImage": {
+        "url": "/brand/logo.png",
+        "altText": "Snacking Spider yarn fund"
+      },
+      "images": [
+        {
+          "url": "/brand/logo.png",
+          "altText": "Snacking Spider yarn fund"
+        }
+      ],
       "variants": [
         {
           "id": "gid://demo/ProductVariant/101",

@@ -16,7 +16,7 @@ export function ProductGallery({
 
   if (images.length === 0) {
     return (
-      <div className="relative aspect-square overflow-hidden rounded-card border border-ink/10 bg-cream-light">
+      <div className="relative aspect-square overflow-hidden rounded-card border border-rose/15 bg-shell">
         <Image
           src="/placeholders/square.svg"
           alt={title}
@@ -31,7 +31,7 @@ export function ProductGallery({
 
   return (
     <div>
-      <div className="relative aspect-square overflow-hidden rounded-card border border-ink/10 bg-cream-light">
+      <div className="relative aspect-square overflow-hidden rounded-card border border-rose/15 bg-shell">
         <Image
           key={active!.url}
           src={active!.url}
@@ -54,8 +54,8 @@ export function ProductGallery({
               aria-pressed={index === selected}
               className={
                 index === selected
-                  ? "relative size-16 overflow-hidden rounded-lg border-2 border-terracotta"
-                  : "relative size-16 overflow-hidden rounded-lg border border-ink/10 opacity-70 hover:opacity-100"
+                  ? "relative size-16 overflow-hidden rounded-lg border-2 border-rose"
+                  : "relative size-16 overflow-hidden rounded-lg border border-rose/15 opacity-70 hover:opacity-100"
               }
             >
               <Image

@@ -3,32 +3,32 @@ import { expect, test } from "@playwright/test";
 test("home links into the shop", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "Handmade crochet",
+    "Soft, strange",
   );
-  await page.getByRole("link", { name: "Shop the collection" }).click();
+  await page.getByRole("link", { name: "Shop ready pieces" }).click();
   await expect(page).toHaveURL(/\/shop/);
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Shop");
 });
 
 test("demo cart: add a product and see it in the cart", async ({ page }) => {
-  await page.goto("/shop/pumpkin-spice-amigurumi");
+  await page.goto("/shop/clownfish-plush");
   await page.getByRole("button", { name: "Add to cart" }).click();
   await expect(page.getByText(/Added\./)).toBeVisible();
   await page.getByRole("link", { name: "View cart" }).click();
   await expect(page.getByRole("heading", { name: "Summary" })).toBeVisible();
-  await expect(page.getByText("Pumpkin spice amigurumi")).toBeVisible();
+  await expect(page.getByText("Clownfish plush")).toBeVisible();
 });
 
 test("gallery filters by tag", async ({ page }) => {
   await page.goto("/gallery");
   await page.getByRole("button", { name: "Autumn" }).click();
-  await expect(page.getByText("Pumpkin patch")).toBeVisible();
+  await expect(page.getByText("Pumpkin plush")).toBeVisible();
 });
 
 test("gallery lightbox is named and closes with Escape", async ({ page }) => {
   await page.goto("/gallery");
-  await page.getByRole("button", { name: /Mushroom gatherer/ }).click();
-  const dialog = page.getByRole("dialog", { name: "Mushroom gatherer" });
+  await page.getByRole("button", { name: /Mushroom duo/ }).click();
+  const dialog = page.getByRole("dialog", { name: "Mushroom duo" });
   await expect(dialog).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(dialog).toBeHidden();
@@ -66,14 +66,14 @@ test("newsletter explains demo mode", async ({ page }) => {
 });
 
 test("cart quantity stepper updates the line and total", async ({ page }) => {
-  await page.goto("/shop/pumpkin-spice-amigurumi");
+  await page.goto("/shop/clownfish-plush");
   await page.getByRole("button", { name: "Add to cart" }).click();
   await page.getByRole("link", { name: "View cart" }).click();
   await page
     .getByRole("button", { name: /Increase quantity/ })
     .click();
   await expect(page.getByText("2 items")).toBeVisible();
-  await expect(page.getByText("$76.00").first()).toBeVisible();
+  await expect(page.getByText("$128.00").first()).toBeVisible();
 });
 
 test("mobile menu closes after navigation", async ({ page }) => {

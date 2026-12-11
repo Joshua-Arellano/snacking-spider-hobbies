@@ -65,7 +65,7 @@ function FieldInput({
 }) {
   const id = `${idPrefix}-${field.name}`;
   const className =
-    "w-full rounded-xl border border-ink/60 bg-cream px-3 py-2 text-sm focus:border-terracotta focus:outline-none focus:ring-2 focus:ring-terracotta/30";
+    "w-full rounded-xl border border-ink/60 bg-ivory px-3 py-2 text-sm focus:border-rose focus:outline-none focus:ring-2 focus:ring-rose/30";
 
   if (field.type === "checkbox") {
     return (
@@ -75,7 +75,7 @@ function FieldInput({
           type="checkbox"
           name={field.name}
           defaultChecked={Boolean(row?.[field.name])}
-          className="size-4 rounded border-ink/30"
+          className="size-4 rounded border-rose/30"
         />
         {field.label}
       </label>
@@ -86,7 +86,7 @@ function FieldInput({
     <div className={field.span ? "space-y-1.5 sm:col-span-2" : "space-y-1.5"}>
       <label htmlFor={id} className="block text-sm font-medium">
         {field.label}
-        {field.required ? <span className="ml-1 text-terracotta">*</span> : null}
+        {field.required ? <span className="ml-1 text-rose">*</span> : null}
       </label>
       {field.type === "textarea" ? (
         <textarea
@@ -110,7 +110,7 @@ function FieldInput({
         />
       )}
       {field.hint ? (
-        <p className="text-xs text-warmgray">{field.hint}</p>
+        <p className="text-xs text-mauve">{field.hint}</p>
       ) : null}
     </div>
   );
@@ -143,7 +143,7 @@ function EntryForm({
       <div className="sm:col-span-2">
         <button
           type="submit"
-          className="rounded-pill bg-terracotta px-5 py-2.5 text-sm font-semibold text-cream"
+          className="rounded-pill bg-rose px-5 py-2.5 text-sm font-semibold text-ivory"
         >
           {submitLabel}
         </button>
@@ -174,9 +174,9 @@ export function ContentAdmin({
       <header className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="text-3xl">{heading}</h1>
-          <p className="mt-1 text-warmgray">{description}</p>
+          <p className="mt-1 text-mauve">{description}</p>
         </div>
-        <p className="text-sm text-warmgray">
+        <p className="text-sm text-mauve">
           {rows.length} {rows.length === 1 ? "entry" : "entries"}
         </p>
       </header>
@@ -198,7 +198,7 @@ export function ContentAdmin({
       </Card>
 
       {rows.length === 0 ? (
-        <p className="rounded-card border border-dashed border-ink/20 bg-cream-light px-6 py-10 text-center text-warmgray">
+        <p className="rounded-card border border-dashed border-rose/25 bg-shell px-6 py-10 text-center text-mauve">
           Nothing here yet. Add the first entry above.
         </p>
       ) : (
@@ -210,7 +210,7 @@ export function ContentAdmin({
                   <p className="font-medium">
                     {valueOf(row, columns[0] ?? "id") || "Untitled"}
                   </p>
-                  <p className="text-sm text-warmgray">
+                  <p className="text-sm text-mauve">
                     {columns
                       .slice(1)
                       .map((column) => valueOf(row, column))
@@ -220,7 +220,7 @@ export function ContentAdmin({
                 </div>
                 <details>
                   <summary
-                    className="cursor-pointer text-sm text-terracotta"
+                    className="cursor-pointer text-sm text-rose"
                     aria-label={`Edit ${valueOf(row, columns[0] ?? "entry")}`}
                   >
                     Edit
@@ -245,7 +245,7 @@ export function ContentAdmin({
                       <input type="hidden" name="id" value={text(row.id)} />
                       <button
                         type="submit"
-                        className="rounded-pill bg-[#9c3b32] px-4 py-2 text-sm font-semibold text-cream"
+                        className="rounded-pill bg-[#9c3b32] px-4 py-2 text-sm font-semibold text-ivory"
                       >
                         Delete
                       </button>

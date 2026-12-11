@@ -21,7 +21,7 @@ export default function ShippingPolicyPage() {
         <li>Ready-made items: 1–3 business days.</li>
         <li>Made-to-order items: usually 2–3 weeks.</li>
         <li>
-          Large commissions and blankets: 6–8 weeks, confirmed in your quote.
+          Large commissions: 6–8 weeks, confirmed in your quote.
         </li>
       </ul>
 

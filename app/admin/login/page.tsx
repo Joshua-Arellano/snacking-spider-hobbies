@@ -22,7 +22,7 @@ export default async function AdminLoginPage({
       <Container className="flex min-h-screen max-w-md flex-col justify-center py-16">
         <Logo />
         <h1 className="mt-8 text-3xl">Sign in</h1>
-        <p className="mt-2 text-warmgray">
+        <p className="mt-2 text-mauve">
           Enter your email and I&apos;ll send you a magic sign-in link.
         </p>
         {error ? (

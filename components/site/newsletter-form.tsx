@@ -59,12 +59,12 @@ export function NewsletterForm() {
           value={email}
           onChange={(event) => setEmail(event.target.value)}
           placeholder="you@example.com"
-          className="w-full rounded-pill border border-ink/60 bg-cream px-4 py-2 text-sm focus:border-terracotta focus:outline-none focus:ring-2 focus:ring-terracotta/30"
+          className="w-full rounded-pill border border-ink/60 bg-ivory px-4 py-2 text-sm focus:border-rose focus:outline-none focus:ring-2 focus:ring-rose/30"
         />
         <button
           type="submit"
           disabled={status.kind === "busy"}
-          className="rounded-pill bg-ink px-5 py-2 text-sm font-semibold text-cream disabled:opacity-60"
+          className="rounded-pill bg-ink px-5 py-2 text-sm font-semibold text-ivory disabled:opacity-60"
         >
           {status.kind === "busy" ? "Joining…" : "Join"}
         </button>
@@ -75,7 +75,7 @@ export function NewsletterForm() {
         className={
           status.kind === "error"
             ? "text-sm text-red-800"
-            : "text-sm text-warmgray"
+            : "text-sm text-mauve"
         }
       >
         {status.kind === "done" || status.kind === "error" ? status.message : null}
